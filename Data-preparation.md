@@ -33,4 +33,36 @@ In the [phenotype_list.csv](https://github.com/MRCIEU/Lifecourse-GWAS/blob/main/
 
 ## Imputed genotype data
 
+These are the requirements for the imputed genotype data:
+
+- Imputed to a recent reference panel such as HRC reference panel v1.1. The Haplotype Reference Consortium offers a free imputation service (including HRC) which you can use [here](https://www.sanger.ac.uk/tool/sanger-imputation-service/) or [here](https://imputationserver.sph.umich.edu/index.html#!). By far the easiest way to do imputation now is to use this service. 
+- Variant positions in build 37
+- Variants filtered to have MAF > 0.01 and imputation quality score > 0.8
+- **IMPORTANT**: Converted to best guess binary plink format without a probability threshold
+- A separate file for each chromosome
+- No spaces in the file names
+- All 22 autosomes should be provided
+- Chromosome X is optional
+
+The `config.env` file has a variable that you must define called `genotype_input_dir`, and another called `bfile_prefix`. In that directory. Suppose that those variables are defined as follows:
+
+```
+genotype_input_dir="/path/to/geno"
+bfile_prefix="geno_chr"
+```
+
+Then we would expect the directory structure to look like this:
+
+```
+/path/to/geno/geno_chr1.bed
+/path/to/geno/geno_chr1.bim
+/path/to/geno/geno_chr1.fam
+/path/to/geno/geno_chr2.bed
+/path/to/geno/geno_chr2.bim
+/path/to/geno/geno_chr2.fam
+...
+/path/to/geno/geno_chr22.bed
+/path/to/geno/geno_chr22.bim
+/path/to/geno/geno_chr22.fam
+```
 
