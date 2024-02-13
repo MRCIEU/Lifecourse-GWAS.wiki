@@ -14,3 +14,7 @@ The main objective of the pipeline is to perform age-stratified GWAS for a numbe
     install.packges("renv")
     renv::restore()
     ```
+
+## Support
+
+If you need support with any of the steps in this pipeline please contact:
