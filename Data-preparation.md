@@ -18,6 +18,8 @@ FID IID value age
 
 Note that `FID IID` doesn't have to be unique, as a single individual could be measured at multiple time points. However, duplicate values of `FID IID age` will be removed in the pipeline.
 
+Extra columns can be included and will be ignored.
+
 ## Covariate data
 
 There should be a single covariate file for the entire analysis. It must be named `pheno_covs.txt` and stored in the `phenotype_input_dir` folder specified in `config.env`, with the following format (note you may need to provide more covariate columns as explained further below):
