@@ -13,8 +13,8 @@ FID IID value age
 
 - `FID` = family ID (recommended to be same as individual ID)
 - `IID` = individual ID
-- `value` = phenotypic value
-- `age` = age at which phenotypic value was measured
+- `value` = phenotypic value. Note that the phenotypic values must be in the units specified in [phenotype_list.csv](https://github.com/MRCIEU/Lifecourse-GWAS/blob/main/phenotype_list.csv), and for sanity checking the phenotype values should be within the specified permitted range in this spreadsheet.
+- `age` = age at which phenotypic value was measured **in years** (non-integer values allowed)
 
 Note that `FID IID` doesn't have to be unique, as a single individual could be measured at multiple time points. However, duplicate values of `FID IID age` will be removed in the pipeline.
 
