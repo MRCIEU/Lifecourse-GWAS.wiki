@@ -1,6 +1,6 @@
 Welcome to the Lifecourse-GWAS wiki!
 
-This wiki will guide you through the Lifecourse-GWAS consortium analysis. Here, you will be able to find instructions for data preparation and access code to generate genome-wide association studies (GWAS) on time-varying phenotypes. We are collecting data on a comprehensive list of phenotypes every year up until 18 years of age and every five years after 18 years of age. 
+This wiki will guide you through the Lifecourse-GWAS consortium analysis. Here, you will be able to find instructions for data preparation and access code to generate genome-wide association studies (GWASs) on time-varying phenotypes. We are collecting data on a comprehensive list of phenotypes every year up until 18 years of age and every five years after 18 years of age. 
 
 We have prepared the pipeline to minimise time and energy required by analysts to contribute data to the overall effort, ensure harmonisation across cohorts, and minimise errors. The use of standardised procedures across all samples is critical in order to increase the effectiveness of the subsequent meta-analyses that we be run internally upon receipt of these GWAS. Because there is always a chance of error, we may ask some analyses to be re-run. We encourage analysts to organize and save their scripts, files, and directories just in case a re-analysis is required.
 
