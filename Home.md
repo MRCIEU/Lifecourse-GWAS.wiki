@@ -20,7 +20,7 @@ Questions about this document can be directed to: lifecourse-gwas-group@bristol.
 
 Working group
 
-Grace Marion Power [grace.power@bristol.ac.uk](mailto:grace.power@bristol.ac.uk)
+Grace M. Power [grace.power@bristol.ac.uk](mailto:grace.power@bristol.ac.uk)
 
 Genevieve Leyden [genevieve.leyden@bristol.ac.uk](mailto:genevieve.leyden@bristol.ac.uk)
 
