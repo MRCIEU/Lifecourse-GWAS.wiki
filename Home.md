@@ -16,9 +16,9 @@ In order to explore how selected phenotypes at different stages in the lifecours
 
 ## Contact details
 
-Questions about this document can be directed to: lifecourse-gwas-group@bristol.ac.uk
+Questions about this Wiki can be directed to: lifecourse-gwas-group@bristol.ac.uk
 
-Working group
+The working group for this consortium consists of:
 
 Grace M. Power grace.power@bristol.ac.uk
 
