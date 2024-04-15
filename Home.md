@@ -21,9 +21,13 @@ Questions about this document can be directed to: lifecourse-gwas-group@bristol.
 Working group
 
 Grace Marion Power [grace.power@bristol.ac.uk](mailto:grace.power@bristol.ac.uk)
+
 Genevieve Leyden [genevieve.leyden@bristol.ac.uk](mailto:genevieve.leyden@bristol.ac.uk)
+
 David Carslake [david.carslake@bristol.ac.uk](mailto:david.carslake@bristol.ac.ukl)
-Eleanor Sanderson [eleanor.sanderson@bristol.ac.uk](mailto:eleanor.sanderson@bristol.ac.uk)
+
+Eleanor Sanderson [eleanor.sanderson@bristol.ac.uk](mailto:eleanor.sanderson@bristol.ac.uk
+
 Gibran Hemani [gibran.hemani@bristol.ac.uk](mailto:gibran.hemani@bristol.ac.uk)
 
 ## Authorship
