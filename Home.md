@@ -4,7 +4,7 @@ This wiki will guide you through the Lifecourse-GWAS consortium analysis. Here, 
 
 We have prepared the pipeline to minimise time and energy required by analysts to contribute data to the overall effort, ensure harmonisation across cohorts, and minimise errors. The use of standardised procedures across all samples is critical in order to increase the effectiveness of the subsequent meta-analyses that we be run internally upon receipt of these GWAS. Because there is always a chance of error, we may ask some analyses to be re-run. We encourage analysts to organize and save their scripts, files, and directories just in case a re-analysis is required.
 
-## Why?
+## Overall purpose
 
 Acute, chronic, and recurring, adverse health conditions that emerge in later life are often shaped by processes experienced throughout life. Gaining a better understanding of how exposures at different stages in the lifecourse influence health outcomes is key to elucidating the potential benefits of specific disease prevention and treatment strategies.
 
@@ -25,13 +25,13 @@ Genevieve Leyden [genevieve.leyden@bristol.ac.uk](mailto:genevieve.leyden@bristo
 David Carslake [david.carslake@bristol.ac.uk](mailto:david.carslake@bristol.ac.ukl)
 Eleanor Sanderson [eleanor.sanderson@bristol.ac.uk](mailto:eleanor.sanderson@bristol.ac.uk)
 Gibran Hemani [gibran.hemani@bristol.ac.uk](mailto:gibran.hemani@bristol.ac.uk)
-George Davey Smith [kz.davey-smith@bristol.ac.uk](mailto:kz.davey-smith@bristol.ac.uk)
 
 ## Authorship
 
 We require all participating groups to populate this form with the names of the co-authors who were involved in this study.
 
 Apart from the main analysts, authors will be grouped based on their contributions:
+
 1.	Analysts (main researchers who carried out the analyses)
 2.	Other researchers (DNA collection, phenotype collection, cleaning data, QC etcetera)
 3.	PI (head of the group/project)
