@@ -1,8 +1,8 @@
 Welcome to the Lifecourse-GWAS wiki!
 
-This wiki will guide you through the Lifecourse-GWAS consortium analysis. We have tried to write the pipeline to minimise time and energy required by analysts to contribute data to the overall effort, to ensure harmonisation across cohorts, and minimise errors. 
+This wiki will guide you through the Lifecourse-GWAS consortium analysis. Here, you will find instructions for data preparation and code for running analyses to generate genome-wide association studies (GWAS) on specified measures of time-varying phenotypes. We are collecting data on a comprehensive list of phenotypes every year up until 18 years of age and every five years after 18 years of age. 
 
-This section provides the instructions for the data preparation and GWAS analyses for specified measures of time-varying phenotypes (BMI,..) every year up until 18 years of age and every five years after 18 years of age as a phenotype in each of the participating cohorts. The use of standardized procedures across all samples is critical in order to increase the effectiveness of the subsequent meta-analyses that we be run internally upon receipt of these GWAS. Because there is always a chance of error, we may ask some analyses to be re-run. We encourage analysts to organize and save their scripts, files, and directories just in case a re-analysis is required.
+We have prepared the pipeline to minimise time and energy required by analysts to contribute data to the overall effort, ensure harmonisation across cohorts, and minimise errors. The use of standardised procedures across all samples is critical in order to increase the effectiveness of the subsequent meta-analyses that we be run internally upon receipt of these GWAS. Because there is always a chance of error, we may ask some analyses to be re-run. We encourage analysts to organize and save their scripts, files, and directories just in case a re-analysis is required.
 
 ## Why have we set up a Lifecourse-GWAS consortium?
 
@@ -10,9 +10,9 @@ Acute, chronic, and recurring, adverse health conditions that emerge in later li
 
 Mendelian randomisation (MR) is a technique that exploits the random assortment of genetic variants inherited from parents to offspring, independent of other traits. This reduces susceptibility to confounding factors, including confounding by undiagnosed existing disease (reverse causation). MR is increasingly being used to estimate causal effects of modifiable risk factors across the lifecourse on later life outcomes. To robustly run MR, valid instrumental variables must be employed which require large-scale datasets comprising phenotype and genotype data. Consequently, analyses are currently confined to the examination of a narrow selection of phenotypes at a few specific time periods due to data restrictions regarding the measurement of multiple phenotypes at specific time periods in most cohort studies. This consortium sets out to expand potential in this area, by aggregating these data from a wide range of cohorts. This will enable us to develop a more comprehensive set of instruments for future MR analyses to be able to estimate the effects of a range of phenotypes at multiple time periods across the lifecourse on later life outcomes.
 
-## Aim
+### Overall aim
 
-In order to explore how selected phenotypes at different stages in the lifecourse modify risk, we will seek to combine the results of multiple genome-wide association studies of these phenotypes in meta-analyses. This will increase the probability of detection of genetic variants associated with individual differences to generate valid instrumental variables for use in MR analyses. 
+In order to explore how selected phenotypes at different stages in the lifecourse modify risk, we seek to combine the results of multiple genome-wide association studies of these phenotypes in meta-analyses. This will increase the probability of detection of genetic variants associated with individual differences to generate valid instrumental variables for use in MR analyses. 
 
 ## Setup
 
