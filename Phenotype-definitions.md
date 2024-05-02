@@ -24,10 +24,12 @@ We are currently including the following set of phenotypes in this analysis roun
 - Leptin,leptin,cont
 - Insulin,insulin,cont
 - Adiponectin,adiponectin,cont
-- CRP,crp,cont
-- IL6,il6,cont
 - Calcium,calcium,cont
 - Vitamin D,vitd,cont
+
+## Immune markers
+- CRP,crp,cont
+- IL6,il6,cont
 
 ## Sex hormones
 - Estrogen,estrogen,cont
