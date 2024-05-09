@@ -2,9 +2,17 @@ We are currently including the following set of phenotypes in this analysis roun
 
 
 ## Anthropometric
-- Body Mass Index - In kg/m2
-- Height - Standing height in centimetres
-- Waist circumference - Measured in cm
+
+### Body Mass Index
+- Units: kg/m2
+
+### Height 
+- Units: cm
+- Definitions: Standing height
+
+### Waist circumference
+- Units: cm
+
 - Waist to hip ratio - Measured in cm/cm
 - Heel bone mineral density
   - Measured in ??
