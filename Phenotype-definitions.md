@@ -82,7 +82,7 @@ We are currently including the following set of phenotypes in this analysis roun
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
-- Adjusments: cholesterol_med 
+- Adjusments: diabetes_status:insulin_medication 
 - Covariates: sex
 
 #### Leptin 
@@ -95,7 +95,7 @@ We are currently including the following set of phenotypes in this analysis roun
 
 - Definition: blood measure. Conversion factor 1 μIU/mL = 6.00 pmol/L.
 - Units: pmol/L
-- Adjustments: insulin_medication 
+- Adjustments: diabetes_status:insulin_medication 
 - Covariates: sex
 
 ##### Adiponectin 
