@@ -38,15 +38,15 @@ We are currently including the following set of phenotypes in this analysis roun
 - Units: Litres (l)
 - Covariates: sex
 
-#### FEV1/FVC ratio
+####  FEV1/FVC ratio
 
 - Definition: Ratio of Forced expiratory volume in 1 second (litres) to Forced Vital Capacity  (litres)
-- Units: Absolute ratio? Z-score of ratio?? 
+- Units: Please state whether absolute ratio value or Z-scores are being provided.  
 - Covariates: sex
 
 ## Cardiovascular
 
-#### Systolic blood pressure (SBP)
+#### Systolic blood pressure (SBP)
 
 - Definition: Automated reading 
 - Units: millimetres of mercury (mmHg)
@@ -55,7 +55,7 @@ We are currently including the following set of phenotypes in this analysis roun
 
 ## Blood measures
 
-#### Low density lipoprotein (LDL) cholesterol
+#### Low density lipoprotein (LDL) cholesterol
 
 - Definition: blood measure
 - Units: millimoles per liter (mmol/L)
@@ -119,14 +119,14 @@ We are currently including the following set of phenotypes in this analysis roun
 
 ## Immune markers
 
-#### C-reactive protein (CRP) 
+#### C-reactive protein (CRP) 
 
 - Definition: blood measure 
 - Units: milligrams per liter (mg/L)
 - Adjustments: cholesterol_med 
 - Covariates: sex
 
-#### Interleukin-6 (Il6) 
+#### Interleukin-6 (Il6) 
 
 - Definition: blood measure 
 - Units: picograms per millilitre (pg/ml)
@@ -134,7 +134,7 @@ We are currently including the following set of phenotypes in this analysis roun
 
 ## Sex hormones
 
-#### Estradiol 
+#### Estradiol 
 
 - Definition: blood measure 
 - Units: picomoles per liter (pmol/L)
@@ -142,7 +142,7 @@ We are currently including the following set of phenotypes in this analysis roun
 - Covariates: sex, age of menarche, parity (number of offspring) and  age at menopause 
 
 
-#### Testosterone 
+#### Testosterone 
 
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
@@ -150,7 +150,7 @@ We are currently including the following set of phenotypes in this analysis roun
 - Covariates: sex, age of menarche, parity (number of offspring) and  age at menopause 
 
 
-#### Sex hormone binding globulin 
+#### Sex hormone binding globulin 
 
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
@@ -160,7 +160,7 @@ We are currently including the following set of phenotypes in this analysis roun
 
 ## Behaviour and Neuropsychiatric  
 
-##### Cognitive function 
+#### Cognitive function 
 
 - Definition: score constructed of... 
 - Units: 
@@ -174,25 +174,25 @@ We are currently including the following set of phenotypes in this analysis roun
 - Covariates: sex
 
 
-##### Physical activity 
+#### Physical activity 
 
 - Definition: score constructed of... 
 - Units: 
 - Covariates: sex
 
-##### Neuroticism personality trait score 
+#### Neuroticism personality trait score 
 
 - Definition: score constructed of... 
 - Units: 
 - Covariates: sex
 
-#### Extraversion personality trait score 
+#### Extraversion personality trait score 
 
 - Definition: score constructed of... 
 - Units: 
 - Covariates: sex
 
-##### Agreeableness personality trait score 
+#### Agreeableness personality trait score 
 
 - Definition: score constructed of... 
 - Units: 
@@ -204,7 +204,7 @@ We are currently including the following set of phenotypes in this analysis roun
 - Units: 
 - Covariates: sex
 
-#### Openness personality trait score 
+#### Openness personality trait score 
     
 - Definition: score constructed of... 
 - Units: 
