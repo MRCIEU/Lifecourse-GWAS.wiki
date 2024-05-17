@@ -59,7 +59,7 @@ We are currently including the following set of phenotypes in this analysis roun
 
 - Definition: blood measure
 - Units: millimoles per liter (mmol/L)
-- Adjustments: cholesterol_med 
+- Adjustments: adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 - Covariates: sex
 
 
