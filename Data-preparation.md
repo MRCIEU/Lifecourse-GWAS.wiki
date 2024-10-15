@@ -1,3 +1,27 @@
+## Covariate data
+
+There should be a single covariate file for the 'static' covariates in the analysis. It must be named `pheno_covariates.txt` and stored in the `phenotype_input_dir` folder specified in `config.env`, with the following minimum format (note you may need to provide more covariate columns as explained further below):
+
+```
+FID IID sex yob
+1 1 1 1970 1
+2 2 1 1974 0
+3 3 2 1987 0
+```
+
+### Adding study-specific covariates
+
+You may add further study specific covariates to the `pheno_covariates.txt` file such as genotyping batch etc. To do this:
+- Update the `config.env` to read
+   `static_covariates="sex yob my_covariate1 my_covariate2"`
+- Update `pheno_covariates.txt` to have these extra columns e.g.
+  ```
+  FID IID sex yob my_covariate1 my_covariate2
+  1 1 1 1970 1 1 0
+  2 2 1 1974 0 1 1
+  3 3 2 1987 0 0 1
+  ```
+
 ## Phenotype data
 
 This file lists all the phenotypes that can be contributed to the analysis: [phenotype_list.csv](https://github.com/MRCIEU/Lifecourse-GWAS/blob/main/phenotype_list.csv). We require one file for every phenotype that is to be contributed. 
@@ -20,18 +44,11 @@ Note that `FID IID` doesn't have to be unique, as a single individual could be m
 
 Extra columns can be included and will be ignored.
 
-## Covariate data
+### Age-specific covariates for some phenotypes
 
-There should be a single covariate file for the entire analysis. It must be named `pheno_covs.txt` and stored in the `phenotype_input_dir` folder specified in `config.env`, with the following format (note you may need to provide more covariate columns as explained further below):
+In the [phenotype_list.csv](https://github.com/MRCIEU/Lifecourse-GWAS/blob/main/phenotype_list.csv) each phenotype lists the covariates that are required for the analysis. Most just specify `sex`, but some require age-specific covariates. For those those phenotypes, please make sure that the phenotype file also has the additional covariate column(s) required. The pipeline will be expecting those age-specific covariates in the phenotype file for that phenotype.
 
-```
-FID IID sex yob cholesterol_med
-1 1 1 1970 1
-2 2 1 1974 0
-3 3 2 1987 0
-```
-
-In the [phenotype_list.csv](https://github.com/MRCIEU/Lifecourse-GWAS/blob/main/phenotype_list.csv) each phenotype lists the covariates that are required for the analysis. Please ensure that all covariates required across all phenotypes are stored in this single covariate file. The pipeline will generate subsets of the file for analysis so that only the relevant covariates are used for each phenotype.
+Not all studies need to contribute all phenotypes - please discuss with us if you have questions about this.
 
 ## Imputed genotype data
 
