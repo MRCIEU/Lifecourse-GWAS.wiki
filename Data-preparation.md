@@ -46,9 +46,15 @@ Extra columns can be included and will be ignored.
 
 ### Age-specific covariates for some phenotypes
 
-In the [phenotype_list.csv](https://github.com/MRCIEU/Lifecourse-GWAS/blob/main/phenotype_list.csv) each phenotype lists the covariates that are required for the analysis. Most just specify `sex`, but some require age-specific covariates. For those those phenotypes, please make sure that the phenotype file also has the additional covariate column(s) required. The pipeline will be expecting those age-specific covariates in the phenotype file for that phenotype.
+In the [phenotype_list.csv](https://github.com/MRCIEU/Lifecourse-GWAS/blob/main/phenotype_list.csv) each phenotype lists the covariates that are required for the analysis. Most just specify `sex`, but some require age-specific covariates. For those phenotypes, please make sure that the phenotype file also has the additional covariate column(s) required. The pipeline will be expecting those age-specific covariates in the phenotype file for that phenotype. This is an example for LDL cholesterol:
 
-Not all studies need to contribute all phenotypes - please discuss with us if you have questions about this.
+```
+FID IID value age cholesterol_med
+1 1 2.6 15 0
+2 2 2.9 23 0
+3 3 2.5 65 1
+```
+
 
 ## Imputed genotype data
 
