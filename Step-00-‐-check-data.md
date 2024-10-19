@@ -1,4 +1,4 @@
-This step checks the input data, and performs some basic formatting.
+This step checks the input genotype data, and performs some basic formatting.
 
 To run:
 
@@ -6,8 +6,23 @@ To run:
 ./01-check-data.sh
 ```
 
+### Check and archive the results
 
-### On Docker
+```bash
+utils/archive.sh 00
+```
+
+### Upload the results to the SFTP
+
+```bash
+utils/upload.sh 00
+```
+
+(Note that this will prompt you for your SFTP password - contact us if you haven't received this.
+
+## (Optional) Running in containers
+
+### Docker
 
 Make sure you've pulled the latest image:
 
@@ -21,7 +36,7 @@ and then run:
 ./utils/run_docker.sh ./01-check-data.sh
 ```
 
-### On Apptainer
+### Apptainer
 
 Make sure you've pulled the latest image:
 
