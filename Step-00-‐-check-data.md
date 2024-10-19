@@ -1,9 +1,12 @@
-This step checks the input genotype data, and performs some basic formatting.
+This step checks the input genotype data, and performs some basic formatting. Notes:
+
+- Make sure that you have your genotype data in plink `bed/bim/fam` format, with a different dataset for each chromosome.
+- Set the `env_threads` variable appropriately - many of the operations in this step will use multi-threading.
 
 To run:
 
 ```bash
-./01-check-data.sh
+./00-check-data.sh
 ```
 
 ### Check and archive the results
@@ -33,7 +36,7 @@ docker pull mrcieu/lifecourse-gwas:latest
 and then run:
 
 ```bash
-./utils/run_docker.sh ./01-check-data.sh
+./utils/run_docker.sh ./00-check-data.sh
 ```
 
 ### Apptainer
@@ -45,5 +48,5 @@ apptainer pull docker://mrcieu/lifecourse-gwas:latest
 ```
 
 ```bash
-./utils/run_apptainer.sh ./01-check-data.sh
+./utils/run_apptainer.sh ./00-check-data.sh
 ```
