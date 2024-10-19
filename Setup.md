@@ -34,6 +34,8 @@ We will only store non-disclosive summary data in here that is safe to transfer 
 
 For the `sftp_username` parameter - please contact us if you haven't received this username and password - it is used to upload results from the analysis to the SFTP server.
 
+For the `cohort_name` parameter - please provide only an alphanumeric string with no spaces or special characters (e.g. `ALSPAC`).
+
 ### 3. Installing R packages
 
 In R (ideally version 4.3.2) run the following:
