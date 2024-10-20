@@ -36,3 +36,16 @@ Lifecourse GWAS consortium website: https://lifecourse-gwas.github.io
 ## Bug reports
 
 Please use the [Github Issues](https://github.com/MRCIEU/Lifecourse-GWAS/issues) page to describe any technical issues you encounter with running the pipeline.
+
+## Credits
+
+This pipeline uses a number of important pieces of software
+
+- [R](https://cran.r-project.org) (plus numerous R packages, see `renv.lock`)
+- [plink2](https://www.cog-genomics.org/plink/2.0/)
+- [fastpca](https://moldyn.github.io/FastPCA/)
+- [gcta](https://yanglab.westlake.edu.cn/software/gcta/)
+- [king](https://www.kingrelatedness.com)
+- [docker](https://docker.com)
+- [apptainer](https://apptainer.org)
+- [snakemake](https://snakemake.readthedocs.io)
