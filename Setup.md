@@ -86,13 +86,13 @@ If you see otherwise, let us know. You may need to use containers to provide the
 
 If you wish to run the analysis in a controlled containerised environment, which we have tested to work with the relevant R packages and binaries pre-installed, you can use docker or apptainer. If you need to use alternative container environments let us know.
 
-For docker:
+For Docker:
 
 ```
 docker pull mrcieu/lifecourse-gwas:latest
 ```
 
-For aptainer:
+For Apptainer:
 
 ```
 apptainer pull docker://mrcieu/lifecourse-gwas:latest
