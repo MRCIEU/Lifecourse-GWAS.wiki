@@ -4,13 +4,13 @@ This step will organise the phenotype and covariate data ready for the GWAS anal
 - Check the `static_covariates="sex yob"` flag in the `config.env` file. You may wish to add cohort specific covariates to your covariates file in which case they must be declared here also. The GWAS is performed in an age stratified manner so covariates that covary with age should not necessarily be a problem but please discuss with us if you're unsure.
 - See the [[Data-preparation]] and [[Phenotype-definitions]] pages to guide you as to how the phenotype and covariate data should be prepared.
 
-To run:
+## To run
 
 ```bash
 ./02-phenotype-organisation.sh
 ```
 
-### Check and archive the results
+## Check and archive the results
 
 Please manually look at the `$results_dir/phenotype_organisation.html` page to check that each phenotype is distributed as you would expect. Also monitor the samples that are being excluded and included and that they are as you expect.
 
@@ -20,7 +20,7 @@ This will generate the tarball and md5 sums for the results for this step:
 utils/archive.sh 02
 ```
 
-### Upload the results to the SFTP
+## Upload the results to the SFTP
 
 ```bash
 utils/upload.sh 02
