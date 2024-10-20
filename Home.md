@@ -21,7 +21,7 @@ If you have a cohort that could make a contribution to these analyses please use
 
 ## Contact details
 
-Questions about this Wiki can be directed to: lifecourse-gwas-group@bristol.ac.uk
+Questions about this Wiki or running the pipeline can be directed to: lifecourse-gwas-group@bristol.ac.uk
 
 The working group for this consortium consists of:
 
@@ -33,3 +33,6 @@ The working group for this consortium consists of:
 
 Lifecourse GWAS consortium website: https://lifecourse-gwas.github.io
 
+## Bug reports
+
+Please use the [Github Issues](https://github.com/MRCIEU/Lifecourse-GWAS/issues) page to describe any technical issues you encounter with running the pipeline.
