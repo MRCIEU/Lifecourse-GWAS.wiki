@@ -10,7 +10,7 @@ This pipeline forms part of the overall [Analysis plan](https://uob-my.sharepoin
 
 ## Principles of collaboration
 
-Please read the Principles of Collaboration [here](https://uob-my.sharepoint.com/:w:/g/personal/sd20930_bristol_ac_uk/EYsqbaHSoYhCusA5zi39nicBmUC15LDaq_nIh4lVBWDtmw?e=2Zp14b)
+Please read the Principles of Collaboration [here](https://uob-my.sharepoint.com/:w:/g/personal/sd20930_bristol_ac_uk/EYsqbaHSoYhCusA5zi39nicBmUC15LDaq_nIh4lVBWDtmw?e=2Zp14b) which details information about software and data sharing, publication and authorship, and extensions to the work.
 
 ## Sign up
 
