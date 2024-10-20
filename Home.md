@@ -28,4 +28,4 @@ David Carslake david.carslake@bristol.ac.uk
 
 Eleanor Sanderson eleanor.sanderson@bristol.ac.uk
 
-Gibran Hemani gibran.hemani@bristol.ac.uk
+Gibran Hemani g.hemani@bristol.ac.uk
