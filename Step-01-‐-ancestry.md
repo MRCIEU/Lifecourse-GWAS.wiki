@@ -26,13 +26,13 @@ Please manually look at the `$results_dir/pcaplot.png` file to check that ancest
 This will generate the tarball and md5 sums for the results for this step:
 
 ```bash
-utils/archive.sh 01
+./utils/archive.sh 01
 ```
 
 ### Upload the results to the SFTP
 
 ```bash
-utils/upload.sh 01
+./utils/upload.sh 01
 ```
 
 (Note that this will prompt you for your SFTP password - contact us if you haven't received this.
