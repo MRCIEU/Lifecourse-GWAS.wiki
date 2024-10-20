@@ -3,6 +3,7 @@ This step will organise the phenotype and covariate data ready for the GWAS anal
 
 - Check the `static_covariates="sex yob"` flag in the `config.env` file. You may wish to add cohort specific covariates to your covariates file in which case they must be declared here also. The GWAS is performed in an age stratified manner so covariates that covary with age should not necessarily be a problem but please discuss with us if you're unsure.
 - See the [[Data-preparation]] and [[Phenotype-definitions]] pages to guide you as to how the phenotype and covariate data should be prepared.
+- This ran in ~20 minutes on 450k samples (two phenotypes) on UK Biobank with `env_threads=100` using 10Gb RAM
 
 ## To run
 
