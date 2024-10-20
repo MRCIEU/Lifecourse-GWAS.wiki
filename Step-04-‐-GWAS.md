@@ -1,4 +1,6 @@
-This step will perform the GWAS analysis using [fastGWA](https://yanglab.westlake.edu.cn/software/gcta/#fastGWA). It will attempt to perform a linear mixed model using the sparse kinships and PCs generated in step `01`. However if that fails to converge it will revert to running a linear model on unrelated samples. Because there are potentially a large number of GWASs that will be run the pipeline will store the results in a `.rds` file that contains only the beta and SE for each variant in order to minimise the amount of disk storage required.
+This step will perform the GWAS analysis using [fastGWA](https://yanglab.westlake.edu.cn/software/gcta/#fastGWA). It will attempt to perform a linear mixed model using the sparse kinships and PCs generated in step `01`. However if that fails to converge it will revert to running a linear model on unrelated samples. Because there are potentially a large number of GWASs that will be run the pipeline will store the results in a `.rds` file that contains only the beta and SE for each variant in order to minimise the amount of disk storage required. Notes:
+
+- One GWAS took approximately 23 minutes using on 450k samples in UKBiobank with `env_threads=100`, using about 3Gb RAM.
 
 ## To run
 
@@ -42,7 +44,7 @@ This will generate the tarball and md5 sums for the results for this step:
 ./utils/archive.sh 04
 ```
 
-Note that we expect one GWAS to require ~60Mb storage, so if you have run 100 GWASs the resulting tarball will be about 6Gb.
+Note that we expect one GWAS to require ~200Mb storage, so if you have run 100 GWASs the resulting tarball will be about 20Gb.
 
 
 ## Upload the results to the SFTP
