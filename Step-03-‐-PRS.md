@@ -1,8 +1,7 @@
 
 This step focuses on quality control of the GxAge interactions. It will evaluate the associations of externally weighted polygenic scores for the traits as positive controls. It will also generate LD matrices at each phenotype x age time point for the known variants for that phenotype. This will help to evaluate if age-differential selection bias could be driving GxAge interactions. Notes:
 
-- The speed of this step will depend on the number of threads specified in the `env_threads` variable in `config.env`.
-- It takes about 5 minutes for 2 phenotypes using the UK Biobank European dataset.
+- This ran in about 2 minutes for 2 phenotypes in 450k samples in UKBiobank with `env_threads=100` and about 10Gb RAM.
 
 ## To run
 
