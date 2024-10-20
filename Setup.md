@@ -90,12 +90,12 @@ For Docker:
 
 ```
 docker pull mrcieu/lifecourse-gwas:latest
-./utils/run_docker ./utils/check.sh
+./utils/run_docker.sh ./utils/check.sh
 ```
 
 For Apptainer:
 
 ```
 apptainer pull docker://mrcieu/lifecourse-gwas:latest
-./utils/run_apptainer ./utils/check.sh
+./utils/run_apptainer.sh ./utils/check.sh
 ```
