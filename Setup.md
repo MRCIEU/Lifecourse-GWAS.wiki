@@ -1,5 +1,15 @@
+### System requirements
 
-### 1. Get the code
+- Linux x86 operating system
+- GNU Bash 5.1.16 or higher
+- R 4.1.0 or higher
+- (Optional) Snakemake 8.19 or higher
+- (Optional) Docker version 26.1.3 or higher
+- (Optional) Apptainer version 1.3.2 or higher
+
+We have attempted to make the pipeline as resource efficient as possible. For the analysis on UK Biobank steps `00-03` required < 10Gb RAM and we used 100 cores to complete in < 1 hour. For the GWAS step `04` it takes a couple of minutes per GWAS using 100 cores and < 5Gb RAM.
+
+### Get the code
 
 Use git to clone the repository: 
 
@@ -7,7 +17,7 @@ Use git to clone the repository:
 git clone https://github.com/MRCIEU/Lifecourse-GWAS.git
 ```
 
-### 2. Configure the analysis
+### Configure the analysis
 
 Setup your directory locations. Copy the `config-template.env` to a new file called `config.env`, then edit it to have the paths to genotype / phenotype data locations etc as required
 
@@ -36,7 +46,7 @@ For the `sftp_username` parameter - please contact us if you haven't received th
 
 For the `cohort_name` parameter - please provide only an alphanumeric string with no spaces or special characters (e.g. `ALSPAC`).
 
-### 3. Installing R packages
+### Installing R packages
 
 In R (ideally version 4.3.2) run the following:
 
@@ -72,7 +82,7 @@ All good!
 
 If you see otherwise, let us know. You may need to use containers to provide the appropriate executable environment.
 
-### 4. Containers (optional)
+### Containers (optional)
 
 If you wish to run the analysis in a controlled containerised environment, which we have tested to work with the relevant R packages and binaries pre-installed, you can use docker or apptainer. If you need to use alternative container environments let us know.
 
