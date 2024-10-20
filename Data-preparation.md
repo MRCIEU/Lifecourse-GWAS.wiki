@@ -68,7 +68,9 @@ FID IID value age cholesterol_med
 
 These are the requirements for the imputed genotype data:
 
-- Imputed to a recent reference panel such as HRC reference panel v1.1. The Haplotype Reference Consortium offers a free imputation service (including HRC) which you can use [here](https://www.sanger.ac.uk/tool/sanger-imputation-service/) or [here](https://imputationserver.sph.umich.edu/index.html#!). By far the easiest way to do imputation now is to use this service. 
+- Imputed to a recent reference panel such as TOPMED, HRC reference panel v1.1. The Haplotype Reference Consortium offers a free imputation service (including HRC) which you can use [here](https://www.sanger.ac.uk/tool/sanger-imputation-service/) or [here](https://imputationserver.sph.umich.edu/index.html#!). By far the easiest way to do imputation now is to use this service. 
+  - If this poses a problem e.g. the cohort has ancestry-specific imputation panels, that's absolutely fine please just let us know
+  - If you will struggle to impute to one of the more recent reference panels then we can accept imputations to 1000 genomes phase 3, but please contact us about this.
 - Variant positions in build 37
 - Variants filtered to have MAF > 0.01 and imputation quality score > 0.8
 - **IMPORTANT**: Converted to best guess binary plink format without a probability threshold
