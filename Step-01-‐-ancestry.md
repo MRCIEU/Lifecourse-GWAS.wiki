@@ -32,7 +32,7 @@ utils/archive.sh 01
 ### Upload the results to the SFTP
 
 ```bash
-utils/upload.sh 00
+utils/upload.sh 01
 ```
 
 (Note that this will prompt you for your SFTP password - contact us if you haven't received this.
