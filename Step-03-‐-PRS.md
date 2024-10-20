@@ -4,13 +4,13 @@ This step focuses on quality control of the GxAge interactions. It will evaluate
 - The speed of this step will depend on the number of threads specified in the `env_threads` variable in `config.env`.
 - It takes about 5 minutes for 2 phenotypes using the UK Biobank European dataset.
 
-To run:
+## To run
 
 ```bash
 ./03-prs.sh
 ```
 
-### Check and archive the results
+## Check and archive the results
 
 Please manually look at the `$results_dir/03/ldmat` directory to check that LD matrices have been generated for each age x phenotype combination available in the study. Also check that the `$results_dir/03/scores.rds` file is there. You may wish to inspect it in R to check that the PRS associations look as expected (e.g. `scores <- readRDS("scores.rds")`, which returns a data frame that has a PRS association for each age x phenotype combination).
 
@@ -20,7 +20,7 @@ This will generate the tarball and md5 sums for the results for this step:
 utils/archive.sh 03
 ```
 
-### Upload the results to the SFTP
+## Upload the results to the SFTP
 
 ```bash
 utils/upload.sh 03
