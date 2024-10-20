@@ -32,7 +32,7 @@ And so to run in parallel on a cluster (e.g. using slurm), supposing you have 10
 
 and submit with `sbatch submit.sh`
 
-### Check and archive the results
+## Check and archive the results
 
 Please manually look at the `$results_dir/04` directory. You should see a `*.fastGWA.rds` file for every phenotype x age x sex combination.
 
@@ -45,7 +45,7 @@ utils/archive.sh 04
 Note that we expect one GWAS to require ~60Mb storage, so if you have run 100 GWASs the resulting tarball will be about 6Gb.
 
 
-### Upload the results to the SFTP
+## Upload the results to the SFTP
 
 ```bash
 utils/upload.sh 04
