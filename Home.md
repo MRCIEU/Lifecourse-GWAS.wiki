@@ -8,7 +8,8 @@ We have prepared the pipeline to minimise time and energy required by analysts t
 
 This pipeline forms part of the overall [Analysis plan](https://uob-my.sharepoint.com/:w:/g/personal/sd20930_bristol_ac_uk/EcHc2YS4szBAmEyCbVH5vpYBGEIBMDO5fx0Wpxbv-BJpgg?e=Cq6aXW). Specifically, it implements the per-cohort age-stratified GWAS studies that will contribute to an overall age-stratified meta analysis.
 
-![LifecourseGWAS-cohort-pipeline drawio](https://github.com/user-attachments/assets/572f9acb-0e9e-4c3d-b4ba-df4e04b07f4e)
+![LifecourseGWAS-cohort-pipeline drawio-2](https://github.com/user-attachments/assets/af9745a3-bb50-4c50-b477-8ca639457844)
+
 
 ## Principles of collaboration
 
