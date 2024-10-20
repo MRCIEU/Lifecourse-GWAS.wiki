@@ -17,13 +17,13 @@ Please manually look at the `$results_dir/phenotype_organisation.html` page to c
 This will generate the tarball and md5 sums for the results for this step:
 
 ```bash
-utils/archive.sh 02
+./utils/archive.sh 02
 ```
 
 ## Upload the results to the SFTP
 
 ```bash
-utils/upload.sh 02
+./utils/upload.sh 02
 ```
 
 (Note that this will prompt you for your SFTP password - contact us if you haven't received this.
