@@ -57,7 +57,7 @@ renv::restore()
 
 This will automatically install all the correctly versioned R packages required to run the pipeline.
 
-### 4. Check things are working
+### Check things are working
 
 To see if the R packages are installed and the binaries are working please run
 
