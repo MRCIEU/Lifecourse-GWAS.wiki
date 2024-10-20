@@ -39,7 +39,7 @@ Please manually look at the `$results_dir/04` directory. You should see a `*.fas
 This will generate the tarball and md5 sums for the results for this step:
 
 ```bash
-utils/archive.sh 04
+./utils/archive.sh 04
 ```
 
 Note that we expect one GWAS to require ~60Mb storage, so if you have run 100 GWASs the resulting tarball will be about 6Gb.
@@ -48,7 +48,7 @@ Note that we expect one GWAS to require ~60Mb storage, so if you have run 100 GW
 ## Upload the results to the SFTP
 
 ```bash
-utils/upload.sh 04
+./utils/upload.sh 04
 ```
 
 (Note that this will prompt you for your SFTP password - contact us if you haven't received this.
