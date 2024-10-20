@@ -17,13 +17,13 @@ Please manually look at the `$results_dir/03/ldmat` directory to check that LD m
 This will generate the tarball and md5 sums for the results for this step:
 
 ```bash
-utils/archive.sh 03
+./utils/archive.sh 03
 ```
 
 ## Upload the results to the SFTP
 
 ```bash
-utils/upload.sh 03
+./utils/upload.sh 03
 ```
 
 (Note that this will prompt you for your SFTP password - contact us if you haven't received this.
