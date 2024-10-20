@@ -73,11 +73,12 @@ These are the requirements for the imputed genotype data:
   - If you will struggle to impute to one of the more recent reference panels then we can accept imputations to 1000 genomes phase 3, but please contact us about this.
 - Variant positions in build 37
 - Variants filtered to have MAF > 0.01 and imputation quality score > 0.8
-- **IMPORTANT**: Converted to best guess binary plink format without a probability threshold
+- **IMPORTANT**: Converted to best guess binary plink format without a probability threshold. An example of how this was done for UK Biobank is [here](https://gist.github.com/explodecomputer/3626cf4280a59d3a8f8685b6faaef19a)
 - A separate file for each chromosome
 - No spaces in the file names
 - All 22 autosomes should be provided
 - Chromosome X is optional
+- A single major ancestral group is represented for a single run of the pipeline. An example of how the major ancestral groups in UKB were clustered can be found [here](https://github.com/MRCIEU/ukb-rap-utils/tree/main/scripts/ancestry).
 
 The `config.env` file has a variable that you must define called `genotype_input_dir`, and another called `bfile_prefix`. In that directory. Suppose that those variables are defined as follows:
 
