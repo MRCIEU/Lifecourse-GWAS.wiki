@@ -2,7 +2,7 @@
 This step will organise the phenotype and covariate data ready for the GWAS analysis. It will create summaries and plots for each phenotype so that we can evaluate the distributional overlaps across cohorts. Efforts have been made to ensure that no individual-level will be shared, and no disclosive data will be included in the summary data that is shared (e.g. jitters are applied to plots etc). Notes:
 
 - Check the `static_covariates="sex yob"` flag in the `config.env` file. You may wish to add cohort specific covariates to your covariates file in which case they must be declared here also. The GWAS is performed in an age stratified manner so covariates that covary with age should not necessarily be a problem but please discuss with us if you're unsure.
-- See the [[Data-prepartion]] and [[Phenotype-definitions]] pages to guide you as to how the phenotype and covariate data should be prepared.
+- See the [[Data-preparation]] and [[Phenotype-definitions]] pages to guide you as to how the phenotype and covariate data should be prepared.
 
 To run:
 
