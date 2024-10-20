@@ -43,7 +43,7 @@ This pipeline uses a number of important pieces of software
 
 - [R](https://cran.r-project.org) (plus numerous R packages, see `renv.lock`)
 - [Plink2](https://www.cog-genomics.org/plink/2.0/)
-- [FlashPCA](https://github.com/gabraham/flashpca)
+- [FlashPCA2](https://github.com/gabraham/flashpca)
 - [GCTA](https://yanglab.westlake.edu.cn/software/gcta/)
 - [KING](https://www.kingrelatedness.com)
 - [Docker](https://docker.com)
