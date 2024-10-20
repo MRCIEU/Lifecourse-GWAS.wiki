@@ -78,6 +78,7 @@ These are the requirements for the imputed genotype data:
 - No spaces in the file names
 - All 22 autosomes should be provided
 - Chromosome X is optional
+- The pipeline will not modify any of the data provided in `$genotype_input_dir`, so that can be a read-only directory if necessary.
 - A single major ancestral group is represented for a single run of the pipeline. An example of how the major ancestral groups in UKB were clustered can be found [here](https://github.com/MRCIEU/ukb-rap-utils/tree/main/scripts/ancestry).
 
 The `config.env` file has a variable that you must define called `genotype_input_dir`, and another called `bfile_prefix`. In that directory. Suppose that those variables are defined as follows:
