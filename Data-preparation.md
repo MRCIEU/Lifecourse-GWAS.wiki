@@ -30,6 +30,9 @@ If you are adding optional study-specific static covariates please ensure that y
 static_covariates="sex yob my_covariate1 my_covariate2"
 ```
 
+Note if year of birth is not available then you can omit this. Don't include the variable in the `pheno_covariates.txt` and make sure it's removed from the `static_covariates` field in `config.env`.
+
+
 ## Phenotype data
 
 This file lists all the phenotypes that can be contributed to the analysis: [phenotype_list.csv](https://github.com/MRCIEU/Lifecourse-GWAS/blob/main/phenotype_list.csv). We require one file for every phenotype that is to be contributed. 
