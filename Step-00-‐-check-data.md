@@ -1,4 +1,4 @@
-This step checks the input genotype data, and performs some basic formatting. Notes:
+This step checks the input genotype data, and extracts an LD pruned subset for subsequent analysis. Notes:
 
 - Make sure that you have your genotype data in plink `bed/bim/fam` format, with a different dataset for each chromosome.
 - This ran in 25 minutes on 450k samples in UK Biobank with `env_threads=100` and used approx 10Gb RAM
