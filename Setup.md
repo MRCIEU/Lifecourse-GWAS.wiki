@@ -28,8 +28,8 @@ cp config-template.env config.env
 We recommend using data paths that are outside of the cloned code repository. You will see that you need the following working data directories, ideally on fast disk that can be accessed by HPC nodes.
 
 ```
+genotype_input_list="/EDIT/THIS/PATH"
 phenotype_input_dir="/EDIT/THIS/PATH"
-genotype_input_dir="/EDIT/THIS/PATH"
 phenotype_processed_dir="/EDIT/THIS/PATH"
 genotype_processed_dir="/EDIT/THIS/PATH"
 ```
@@ -45,6 +45,10 @@ We will only store non-disclosive summary data in here that is safe to transfer 
 For the `sftp_username` parameter - please contact us if you haven't received this username and password - it is used to upload results from the analysis to the SFTP server.
 
 For the `cohort_name` parameter - please provide only an alphanumeric string with no spaces or special characters (e.g. `ALSPAC`).
+
+## Specifying `genotype_input_list`
+
+The location of the `.bgen` and `.sample` files need to be specified in a particular way, please see [here for details](https://github.com/MRCIEU/Lifecourse-GWAS/wiki/Data-preparation#creating-the-genotype_input_list).
 
 ## Installing R packages
 
@@ -74,9 +78,18 @@ Checking plink...
 All good!
 Checking flashpca...
 All good!
-Checking gcta...
+Checking king...
 All good!
-Checking gcta...
+Checking king...
+All good!
+Checking regenie...
+All good!
+Checking bgenix...
+All good!
+Checking cohort name...
+<cohort_name> is a valid cohort name!
+Checking genotype input list...
+Checking 23 bgen files exist
 All good!
 ```
 
