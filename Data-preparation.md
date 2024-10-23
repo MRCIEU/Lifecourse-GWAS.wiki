@@ -76,7 +76,7 @@ These are the requirements for the imputed genotype data:
   - If you will struggle to impute to one of the more recent reference panels then we can accept imputations to 1000 genomes phase 3, but please contact us about this.
 - Variant positions in build 37
 - Variants filtered to have MAF > 0.01 and imputation quality score > 0.8
-- **IMPORTANT**: Converted to best guess binary plink format without a probability threshold. An example of how this was done for UK Biobank is [here](https://gist.github.com/explodecomputer/3626cf4280a59d3a8f8685b6faaef19a)
+- Imputed data must be in `bgen-1.2` format. You can use `plink2` to convert other formats (e.g. vcf, pgen etc) to `bgen-1.2` format if necessary.
 - A separate file for each chromosome
 - No spaces in the file names
 - All 22 autosomes should be provided
@@ -84,25 +84,50 @@ These are the requirements for the imputed genotype data:
 - The pipeline will not modify any of the data provided in `$genotype_input_dir`, so that can be a read-only directory if necessary.
 - A single major ancestral group is represented for a single run of the pipeline. An example of how the major ancestral groups in UKB were clustered can be found [here](https://github.com/MRCIEU/ukb-rap-utils/tree/main/scripts/ancestry).
 
-The `config.env` file has a variable that you must define called `genotype_input_dir`, and another called `bfile_prefix`. In that directory. Suppose that those variables are defined as follows:
+
+### Creating the `genotype_input_list`
+
+The pipeline needs to know which `.bgen` and `.sample` files to use for the analysis. To do this, please create a file (e.g. `bgen_files.txt` that has a structure like this:
 
 ```
-genotype_input_dir="/path/to/geno"
-bfile_prefix="geno_chr"
+/path/to/data_01.bgen /path/to/data.sample
+/path/to/data_02.bgen /path/to/data.sample
+/path/to/data_03.bgen /path/to/data.sample
+/path/to/data_04.bgen /path/to/data.sample
+/path/to/data_05.bgen /path/to/data.sample
+/path/to/data_06.bgen /path/to/data.sample
+/path/to/data_07.bgen /path/to/data.sample
+/path/to/data_08.bgen /path/to/data.sample
+/path/to/data_09.bgen /path/to/data.sample
+/path/to/data_10.bgen /path/to/data.sample
+/path/to/data_11.bgen /path/to/data.sample
+/path/to/data_12.bgen /path/to/data.sample
+/path/to/data_13.bgen /path/to/data.sample
+/path/to/data_14.bgen /path/to/data.sample
+/path/to/data_15.bgen /path/to/data.sample
+/path/to/data_16.bgen /path/to/data.sample
+/path/to/data_17.bgen /path/to/data.sample
+/path/to/data_18.bgen /path/to/data.sample
+/path/to/data_19.bgen /path/to/data.sample
+/path/to/data_20.bgen /path/to/data.sample
+/path/to/data_21.bgen /path/to/data.sample
+/path/to/data_22.bgen /path/to/data.sample
+/path/to/data_23.bgen /path/to/data_23.sample
 ```
 
-Then we would expect the directory structure to look like this:
+Essentially each row represents one chromosome, and it has two paths - one to the `.bgen` file for that chromosome and one to the `.sample` file for that chromosome.
+
+Once you've created this file please specify where to find it in the `config.env` file e.g.
 
 ```
-/path/to/geno/geno_chr1.bed
-/path/to/geno/geno_chr1.bim
-/path/to/geno/geno_chr1.fam
-/path/to/geno/geno_chr2.bed
-/path/to/geno/geno_chr2.bim
-/path/to/geno/geno_chr2.fam
-...
-/path/to/geno/geno_chr22.bed
-/path/to/geno/geno_chr22.bim
-/path/to/geno/geno_chr22.fam
+genotype_input_list="/path/to/bgen_files.txt"
+```
+
+### `bgen-1.2` and indexing
+
+The analysis will run faster if the `.bgen` files are version 1.2 and have corresponding index files (e.g. each `.bgen` file also has a `.bgen.bgi` index file. We have created a helper script to migrate to version 1.2 and create an index:
+
+```
+./utils/update_bgen.sh
 ```
 
