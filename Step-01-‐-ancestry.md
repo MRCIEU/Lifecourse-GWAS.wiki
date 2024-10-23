@@ -1,10 +1,10 @@
-This step will prune the genotype data to generate kinship matrices and principal components. Notes:
+This step will generate principal components if required. Notes:
 
 - Ensure that `env_family_data="true"` in the `config.env` file is set if the data has substantial relatedness. This will ensure that the relatedness is handled appropriately. If it is set to `"false"` then this step will identify a subset of ~unrelated individuals for the main analyses.
 - The number of PCs that will be used by default is 10, but set the `config.env` file to the appropriate number for your study.
 - The pipeline expects the analysis to be run on a single ancestral group. If your cohort has substantial numbers of samples across multiple ancestral please ensure that you run the pipeline separately for each of those major ancestral groups. Some cohorts may be comprised of largely admixed individuals. In general we suggest treating such cohorts as a single group, but we would defer to your experience of how best to handle your cohort.
 - If you have pre-calculated PCs for the samples in these data you are welcome to provide them. Please store them in `$genotype_processed_dir/pcs.txt`, with columns `FID, IID, PC1, PC2, ...`. 
-- This ran in ~4 hours on 450k samples in UKBiobank using `env_threads=100` and up to 32Gb RAM
+- This ran in ~2 hours on 450k samples in UKBiobank using `env_threads=100` and up to 32Gb RAM
 
 To run:
 
