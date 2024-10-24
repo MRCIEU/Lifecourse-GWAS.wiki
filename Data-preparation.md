@@ -141,8 +141,12 @@ If you are using `.bgen` files, note that the analysis will run faster if the `.
 ./utils/update_bgen.sh /path/to/new/bgen1.2/directory
 ```
 
+Note that this will copy your original `${genotype_input_list}` file to `${genotype_input_list}.original` and create a new file with the bgen1.2 files listed in the original `${genotype_input_list}`.
+
 Alternatively you could migrate to `.pgen` files:
 
 ```
 ./utils/bgen_to_pgen.sh /path/to/new/pgen/directory
 ```
+
+Note that this will copy your original `${genotype_input_list}` file to `${genotype_input_list}.original` and create a new file with the pgen files listed in the original `${genotype_input_list}`.
