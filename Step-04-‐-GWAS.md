@@ -38,6 +38,16 @@ And so to run in parallel on a cluster (e.g. using slurm), supposing you have 23
 
 and submit with `sbatch submit.sh`
 
+## Post-GWAS processing
+
+Once all the GWASs have been completed please aggregate and summarise these results with
+
+```
+./04c-gwas.sh
+```
+
+This takes approximately 2 minutes per phenotype x age x sex GWAS.
+
 ## Check and archive the results
 
 Please manually look at the `$results_dir/04` directory. You should see a `*.regenie.rds` file for every phenotype x age x sex combination.
@@ -73,11 +83,14 @@ and then run:
 
 ```bash
 ./utils/run_docker.sh ./04a-gwas.sh
-./utils/run_docker.sh ./04ab-gwas.sh 1
-./utils/run_docker.sh ./04ab-gwas.sh 2
+./utils/run_docker.sh ./04b-gwas.sh 1
+./utils/run_docker.sh ./04b-gwas.sh 2
+etc
 ```
 
-etc
+```bash
+./utils/run_docker.sh ./04c-gwas.sh
+```
 
 ### Apptainer
 
@@ -91,6 +104,9 @@ apptainer pull docker://mrcieu/lifecourse-gwas:latest
 ./utils/run_apptainer.sh ./04a-gwas.sh
 ./utils/run_apptainer.sh ./04b-gwas.sh 1
 ./utils/run_apptainer.sh ./04b-gwas.sh 2
+etc
 ```
 
-etc
+```bash
+./utils/run_apptainer.sh ./04c-gwas.sh
+```
