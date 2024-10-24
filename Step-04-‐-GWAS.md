@@ -4,7 +4,7 @@ Because there are potentially a large number of GWASs that will be run the pipel
 
 - To run 66 GWASs took approximately 15 hours using on 450k samples in UKBiobank with `env_threads=100`, using about 3Gb RAM.
 
-## To run step 1:
+## To run step 1
 
 ```
 ./04a-gwas.sh
@@ -12,7 +12,7 @@ Because there are potentially a large number of GWASs that will be run the pipel
 
 This will be use the `env_threads` variable in `config.env` to determine how many threads to use for each GWAS. It ran in about 10 hours for 66 GWASs in UK Biobank.
 
-## To run step 2:
+## To run step 2
 
 One GWAS needs to be run for every age x phenotype x sex combination. The scripts split the analysis by chromosome. To run just chromosome 22 run:
 
