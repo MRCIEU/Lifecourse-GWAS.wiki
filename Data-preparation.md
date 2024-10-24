@@ -87,7 +87,13 @@ These are the requirements for the imputed genotype data:
 
 ### Creating the `genotype_input_list`
 
-The pipeline needs to know which `.bgen` and `.sample` files to use for the analysis. To do this, please create a file (e.g. `bgen_files.txt` that has a structure like this:
+You can provide imputed genotype either as `.bgen` format or in plink2's `.pgen` format. If you provide data for the X chromosome, males must be coded as diploid (i.e. 0/2) which is difficult to achieve with `.bgen` format. Therefore we suggest you provide at least the X chromosome in `.pgen` format. You can convert `.bgen` to `.pgen` easily with plink2 for example
+
+```
+plink2 --bgen /path/to/data_23.bgen ref-first --sample /path/to/data_23.sample --make-pgen --out /path/to/data_23
+```
+
+The pipeline needs to be able to find these files to use for the analysis. To do this, please create a file (e.g. `geno_files.txt` that has a structure like this:
 
 ```
 /path/to/data_01.bgen /path/to/data.sample
@@ -112,22 +118,33 @@ The pipeline needs to know which `.bgen` and `.sample` files to use for the anal
 /path/to/data_20.bgen /path/to/data.sample
 /path/to/data_21.bgen /path/to/data.sample
 /path/to/data_22.bgen /path/to/data.sample
-/path/to/data_23.bgen /path/to/data_23.sample
+/path/to/data_23
 ```
 
-Essentially each row represents one chromosome, and it has two paths - one to the `.bgen` file for that chromosome and one to the `.sample` file for that chromosome.
+Explanation:
+
+- Each row represents one chromosome
+- For a `.bgen` file it has two paths in the row - one to the `.bgen` file for that chromosome and one to the `.sample` file for that chromosome
+- `.sample` files can be 're-used' for multiple chromosomes if necessary
+- For a `.pgen` file (e.g. as required for the X chromosome, `data_23`) please just provide the file prefix. The pipeline will then be able to determine if that chromosome's data is in `.pgen` format or `.bgen` format.
+- Ideally order the rows in chromosome order. **Please ensure that the X chromosome is the last row**.
 
 Once you've created this file please specify where to find it in the `config.env` file e.g.
 
 ```
-genotype_input_list="/path/to/bgen_files.txt"
+genotype_input_list="/path/to/geno_files.txt"
 ```
 
 ### `bgen-1.2` and indexing
 
-The analysis will run faster if the `.bgen` files are version 1.2 and have corresponding index files (e.g. each `.bgen` file also has a `.bgen.bgi` index file. We have created a helper script to migrate to version 1.2 and create an index:
+If you are using `.bgen` files, note that the analysis will run faster if the `.bgen` files are version 1.2 and have corresponding index files (e.g. each `.bgen` file also has a `.bgen.bgi` index file. We have created a helper script to migrate to version 1.2 and create an index:
 
 ```
-./utils/update_bgen.sh
+./utils/update_bgen.sh /path/to/new/bgen1.2/directory
 ```
 
+Alternatively you could migrate to `.pgen` files:
+
+```
+./utils/bgen_to_pgen.sh /path/to/new/pgen/directory
+```
