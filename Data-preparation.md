@@ -74,16 +74,14 @@ These are the requirements for the imputed genotype data:
 - Imputed to a recent reference panel such as TOPMED, HRC reference panel v1.1. The Haplotype Reference Consortium offers a free imputation service (including HRC) which you can use [here](https://www.sanger.ac.uk/tool/sanger-imputation-service/) or [here](https://imputationserver.sph.umich.edu/index.html#!). By far the easiest way to do imputation now is to use this service. 
   - If this poses a problem e.g. the cohort has ancestry-specific imputation panels, that's absolutely fine please just let us know
   - If you will struggle to impute to one of the more recent reference panels then we can accept imputations to 1000 genomes phase 3, but please contact us about this.
-- Variant positions in build 37
-- Variants filtered to have MAF > 0.01 and imputation quality score > 0.8
-- Imputed data must be in `bgen-1.2` format. You can use `plink2` to convert other formats (e.g. vcf, pgen etc) to `bgen-1.2` format if necessary.
+- Variant positions in hg19 or hg38
+- Imputed data must be in [`bgen`](https://www.chg.ox.ac.uk/~gav/bgen_format/) or [`pgen`](https://www.cog-genomics.org/plink/2.0/formats#pgen) format.
 - A separate file for each chromosome
 - No spaces in the file names
 - All 22 autosomes should be provided
-- Chromosome X is optional
+- Chromosome X is optional, but should be provided in `.pgen` format.
 - The pipeline will not modify any of the data provided in `$genotype_input_dir`, so that can be a read-only directory if necessary.
 - A single major ancestral group is represented for a single run of the pipeline. An example of how the major ancestral groups in UKB were clustered can be found [here](https://github.com/MRCIEU/ukb-rap-utils/tree/main/scripts/ancestry).
-
 
 ### Creating the `genotype_input_list`
 
