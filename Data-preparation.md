@@ -75,21 +75,17 @@ These are the requirements for the imputed genotype data:
   - If this poses a problem e.g. the cohort has ancestry-specific imputation panels, that's absolutely fine please just let us know
   - If you will struggle to impute to one of the more recent reference panels then we can accept imputations to 1000 genomes phase 3, but please contact us about this.
 - Variant positions in hg19 or hg38
-- Imputed data must be in [`bgen`](https://www.chg.ox.ac.uk/~gav/bgen_format/) or [`pgen`](https://www.cog-genomics.org/plink/2.0/formats#pgen) format.
+- Imputed data must be in [`bgen`](https://www.chg.ox.ac.uk/~gav/bgen_format/) format.
 - A separate file for each chromosome
 - No spaces in the file names
 - All 22 autosomes should be provided
-- Chromosome X is optional, but should be provided in `.pgen` format.
+- Chromosome X is optional, but should be provided in `.pgen` format. A single chromosome X file is required, so please take care in combining males and females. If this is done erroneously (e.g. creating apparent multiploidy at some variants) then step `00b` will throw an error.
 - The pipeline will not modify any of the data provided in `$genotype_input_dir`, so that can be a read-only directory if necessary.
 - A single major ancestral group is represented for a single run of the pipeline. An example of how the major ancestral groups in UKB were clustered can be found [here](https://github.com/MRCIEU/ukb-rap-utils/tree/main/scripts/ancestry).
 
 ### Creating the `genotype_input_list`
 
-You can provide imputed genotype either as `.bgen` format or in plink2's `.pgen` format. If you provide data for the X chromosome, males must be coded as diploid (i.e. 0/2) which is difficult to achieve with `.bgen` format. Therefore we suggest you provide at least the X chromosome in `.pgen` format. You can convert `.bgen` to `.pgen` easily with plink2 for example
-
-```
-plink2 --bgen /path/to/data_23.bgen ref-first --sample /path/to/data_23.sample --make-pgen --out /path/to/data_23
-```
+The imputed genotype data must be provided as `.bgen` format. If you provide data for the X chromosome, males must be coded as diploid (i.e. 0/2).
 
 The pipeline needs to be able to find these files to use for the analysis. To do this, please create a file (e.g. `geno_files.txt` that has a structure like this:
 
@@ -116,7 +112,7 @@ The pipeline needs to be able to find these files to use for the analysis. To do
 /path/to/data_20.bgen /path/to/data.sample
 /path/to/data_21.bgen /path/to/data.sample
 /path/to/data_22.bgen /path/to/data.sample
-/path/to/data_23
+/path/to/data_23.bgen /path/to/data.sample
 ```
 
 Explanation:
@@ -124,7 +120,6 @@ Explanation:
 - Each row represents one chromosome
 - For a `.bgen` file it has two paths in the row - one to the `.bgen` file for that chromosome and one to the `.sample` file for that chromosome
 - `.sample` files can be 're-used' for multiple chromosomes if necessary
-- For a `.pgen` file (e.g. as required for the X chromosome, `data_23`) please just provide the file prefix. The pipeline will then be able to determine if that chromosome's data is in `.pgen` format or `.bgen` format.
 - Ideally order the rows in chromosome order. **Please ensure that the X chromosome is the last row**.
 
 Once you've created this file please specify where to find it in the `config.env` file e.g.
@@ -142,11 +137,3 @@ If you are using `.bgen` files, note that the analysis will run faster if the `.
 ```
 
 Note that this will copy your original `${genotype_input_list}` file to `${genotype_input_list}.original` and create a new file with the bgen1.2 files listed in the original `${genotype_input_list}`.
-
-Alternatively you could migrate to `.pgen` files:
-
-```
-./utils/bgen_to_pgen.sh /path/to/new/pgen/directory
-```
-
-Note that this will copy your original `${genotype_input_list}` file to `${genotype_input_list}.original` and create a new file with the pgen files listed in the original `${genotype_input_list}`.
