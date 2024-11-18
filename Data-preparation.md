@@ -68,7 +68,7 @@ ID3 ID3 2.5 65 1
 
 ## Optional sample inclusion file
 
-It may be convenient to use bulk phenotype or genotype data files and specify a subset of individuals in those files to be analysed in the pipeline. Do this by setting `sample_inclusion_list="/path/to/textfile"` and formatting this file with one individual per row, with their family ID and individual ID columns e.g.
+It may be convenient to use bulk phenotype or genotype data files and specify a subset of individuals in those files to be analysed in the pipeline. Do this by setting `sample_inclusion_list="/path/to/textfile"` in `config.env` and formatting this file with one individual per row, with their family ID and individual ID columns e.g.
 
 ```
 ID1 ID1
@@ -76,6 +76,9 @@ ID2 ID2
 ID3 ID3
 ```
 
+This could be useful if you have multiple ancestries in your genotype data, if you know the ancestral groups for each individual you can just specify the inclusion list instead of creating genotype data subsets.
+
+If `sample_include_list=""` is left blank then the pipeline will attempt to use all individuals.
 
 ## Imputed genotype data
 
