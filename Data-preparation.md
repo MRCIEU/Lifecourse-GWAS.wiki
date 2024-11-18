@@ -66,6 +66,16 @@ FID IID value age cholesterol_med
 3 3 2.5 65 1
 ```
 
+## Optional sample inclusion file
+
+It may be convenient to use bulk phenotype or genotype data files and specify a subset of individuals in those files to be analysed in the pipeline. Do this by setting `sample_inclusion_list="/path/to/textfile"` and formatting this file with one individual per row, with their family ID and individual ID columns e.g.
+
+```
+ID1 ID1
+ID2 ID2
+ID3 ID3
+```
+
 
 ## Imputed genotype data
 
