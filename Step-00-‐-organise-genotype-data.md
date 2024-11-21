@@ -18,6 +18,8 @@ This step checks the input genotype data, extracts an LD pruned subset for subse
 
 ## Upload the results to the SFTP
 
+Contact us to alert us that you plan to upload your results!
+
 ```bash
 ./utils/upload.sh 00
 ```
