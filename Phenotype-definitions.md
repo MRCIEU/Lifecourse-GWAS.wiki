@@ -28,7 +28,7 @@ Note: These data will also be used to calculate BMI-for-age z-scores, applying t
 
 #### Bone mineral density
         
-- Definition: Measured using Dual-Energy X-ray Absorptiometry (DXA) scanning equipment. Assess the whole body minus the head. Reported as whole-body areal bone mineral density (aBMD).
+- Definition: Total body bone mineral density (TB-BMD) measured using Dual-Energy X-ray Absorptiometry (DXA) scanning equipment.
 - Units: grams/centimeters^2 (g/cm2)
 - Covariates: sex
 
