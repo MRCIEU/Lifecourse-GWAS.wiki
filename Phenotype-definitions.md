@@ -108,7 +108,7 @@ Note: These data will also be used to calculate BMI-for-age z-scores, applying t
 - Adjustments: diabetes_status:insulin_medication 
 - Covariates: sex
 
-##### Adiponectin 
+#### Adiponectin 
 
 - Definition: blood measure 
 - Units: micrograms per milliliter (μg/ml)
