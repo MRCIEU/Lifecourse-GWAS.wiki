@@ -55,6 +55,14 @@ Note: These data will also be used to calculate BMI-for-age z-scores, applying t
 - Adjustments: adjust for blood pressure medication. Applying a constant increase of 15mmHg in individuals taking medication.  
 - Covariates: sex
 
+#### Diastolic blood pressure (DBP)
+
+- Definition: Automated reading
+- Units: millimetres of mercury (mmHg)
+- Adjustments: adjust for blood pressure medication. Applying a constant increase of 15mmHg in individuals taking medication.
+- Covariates: sex
+
+
 ## Blood measures
 
 #### Low density lipoprotein (LDL) cholesterol
