@@ -7,6 +7,8 @@ We are currently including the following set of phenotypes in this analysis roun
 - Units: kilograms/metres^2 (kg/m2)
 - Covariates: sex
 
+Note: These data will also be used to calculate BMI-for-age z-scores, applying the WHO growth reference standards for individuals aged 5 to 19 years. This standardised approach ensures accurate age- and sex-specific assessments based on internationally recognised benchmarks.
+
 #### Height
 
 - Definition: Standing height
@@ -24,9 +26,9 @@ We are currently including the following set of phenotypes in this analysis roun
 - Units: Absolute ratio 
 - Covariates: sex
 
-#### Heel bone mineral density
+#### Bone mineral density
         
-- Definition: Measured by Quantitative Ultrasound Index through the calcaneus
+- Definition: Measured using Dual-Energy X-ray Absorptiometry (DXA) scanning equipment. Assess the whole body minus the head. Reported as whole-body areal bone mineral density (aBMD).
 - Units: grams/centimeters^2 (g/cm2)
 - Covariates: sex
 
@@ -157,57 +159,5 @@ We are currently including the following set of phenotypes in this analysis roun
 - Adjustments: apply constant for hormonal contraception use, and hormone replacement therapy 
 - Covariates: sex, age of menarche, parity (number of offspring) and  age at menopause 
 
-
-## Behaviour and Neuropsychiatric  
-
-#### Cognitive function 
-
-- Definition: score constructed of... 
-- Units: 
-- Covariates: sex
-
-
-#### Depression score
-
-- Definition: score constructed of... 
-- Units: 
-- Covariates: sex
-
-
-#### Physical activity 
-
-- Definition: score constructed of... 
-- Units: 
-- Covariates: sex
-
-#### Neuroticism personality trait score 
-
-- Definition: score constructed of... 
-- Units: 
-- Covariates: sex
-
-#### Extraversion personality trait score 
-
-- Definition: score constructed of... 
-- Units: 
-- Covariates: sex
-
-#### Agreeableness personality trait score 
-
-- Definition: score constructed of... 
-- Units: 
-- Covariates: sex
-
-##### Conscientiousness personality trait score 
-
-- Definition: score constructed of... 
-- Units: 
-- Covariates: sex
-
-#### Openness personality trait score 
-    
-- Definition: score constructed of... 
-- Units: 
-- Covariates: sex
 
 
