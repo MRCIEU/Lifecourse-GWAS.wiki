@@ -61,9 +61,9 @@ In the [phenotype_list.csv](https://github.com/MRCIEU/Lifecourse-GWAS/blob/main/
 
 ```
 FID IID value age cholesterol_med
-ID1 ID1 2.6 15 0.33
-ID2 ID2 2.9 23 0.92
-ID3 ID3 2.5 65 1.08
+ID1 ID1 2.6 15.33 0
+ID2 ID2 2.9 23.50 0
+ID3 ID3 2.5 65.83 1
 ```
 
 ## Optional sample inclusion file
