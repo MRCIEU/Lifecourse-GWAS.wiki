@@ -41,9 +41,9 @@ e.g. to run the analysis for body mass index there must be a file named `bmi.txt
 
 ```
 FID IID value age
-ID1 ID1 23.000 15.2
-ID2 ID2 27.000 23.8
-ID3 ID3 18.000 5.0
+ID1 ID1 23.000 15.25
+ID2 ID2 27.000 23.33
+ID3 ID3 18.000 5.00
 ```
 
 - `FID` = family ID (recommended to be same as individual ID)
@@ -61,9 +61,9 @@ In the [phenotype_list.csv](https://github.com/MRCIEU/Lifecourse-GWAS/blob/main/
 
 ```
 FID IID value age cholesterol_med
-ID1 ID1 2.6 15 0.3
-ID2 ID2 2.9 23 0.9
-ID3 ID3 2.5 65 1.1
+ID1 ID1 2.6 15 0.33
+ID2 ID2 2.9 23 0.92
+ID3 ID3 2.5 65 1.08
 ```
 
 ## Optional sample inclusion file
