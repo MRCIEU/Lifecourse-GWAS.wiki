@@ -15,6 +15,9 @@ Note: These data will also be used to calculate BMI-for-age z-scores, applying t
 - Units: centimeters (cm)
 - Covariates: sex
 
+Note: These data will also be used to calculate height-for-age z-scores, applying the WHO growth reference standards for individuals aged 0 to 19 years. This standardised approach ensures accurate age- and sex-specific assessments based on internationally recognised benchmarks.
+
+
 #### Waist circumference
 
 - Units: centimeters (cm)
@@ -26,7 +29,7 @@ Note: These data will also be used to calculate BMI-for-age z-scores, applying t
 - Units: Absolute ratio 
 - Covariates: sex
 
-#### Bone mineral density
+#### Bone mineral density (BMD)
         
 - Definition: Total body bone mineral density (TB-BMD) measured using Dual-Energy X-ray Absorptiometry (DXA) scanning equipment.
 - Units: grams/centimeters^2 (g/cm2)
