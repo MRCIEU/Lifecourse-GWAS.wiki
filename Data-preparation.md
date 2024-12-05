@@ -19,12 +19,12 @@ ID3 ID3 2 NA 0 0
 
 - `FID` (required) = family ID (recommended to be same as individual ID) 
 - `IID` (required) = individual ID
-- `yob` (required) = Year of birth
+- `yob` (required) = Year of birth. Note that this may be difficult to source for some cohorts. This covariate matters most for multi-generational cohorts. If year of birth is not easily available then an indicator of generation by providing approximate decade of birth for example will suffice.
 - `sex` (required) = Number of X chromosomes (e.g. 1 for male, 2 for female)
 - `my_covariate1` (optional) = Additional study-specific covariate e.g. batch
 - `my_covariate2` (optional) = Additional study-specific covariate e.g. batch
 
-**Please ensure that every individual being analysed has an entry in this `static_covariates.txt` file.**
+**Please ensure that every individual being analysed has an entry in this `static_covariates.txt` file.** This file will be used to provide covariates for all phenotypes, so if individuals are present in the phenotype files but don't have static covariates then they will be omitted from the analaysis for that phenotype.
 
 If you are adding optional study-specific static covariates please ensure that your `config.env` file is also updated for example the line defining `static_covariates` will look like:
 
