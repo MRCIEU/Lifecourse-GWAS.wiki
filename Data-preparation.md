@@ -8,7 +8,7 @@ There are three types of covariate data used in the pipeline
 
 ### Static covariates
 
-There should be a single covariate file for the 'static' covariates in the analysis. It must be named `pheno_covariates.txt` and stored in the `phenotype_input_dir` folder specified in `config.env`, with the following minimum format (note you may need to provide more covariate columns as explained further below):
+There should be a single covariate file for the 'static' covariates in the analysis. It must be named `static_covariates.txt` and stored in the `phenotype_input_dir` folder specified in `config.env`, with the following minimum format (note you may need to provide more covariate columns as explained further below):
 
 ```
 FID IID sex yob my_covariate1 my_covariate2
