@@ -17,7 +17,6 @@ Note: These data will also be used to calculate BMI-for-age z-scores, applying t
 
 Note: These data will also be used to calculate height-for-age z-scores, applying the WHO growth reference standards for individuals aged 0 to 19 years. This standardised approach ensures accurate age- and sex-specific assessments based on internationally recognised benchmarks.
 
-
 #### Waist circumference
 
 - Units: centimeters (cm)
@@ -34,7 +33,6 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 - Definition: Total body bone mineral density (TB-BMD) measured using Dual-Energy X-ray Absorptiometry (DXA) scanning equipment.
 - Units: grams/centimeters^2 (g/cm2)
 - Covariates: sex
-
 
 ## Lung function 
 
@@ -55,8 +53,8 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: Automated reading 
 - Units: millimetres of mercury (mmHg)
-- Adjustments: adjust for blood pressure medication. Applying a constant increase of 15mmHg in individuals taking medication.  
-- Covariates: sex
+- Covariates: sex, blood pressure medication (bp_med; Yes = 1, No =0)
+We will adjust for blood pressure medication by applying a a constant increase of 15mmHg in individuals taking medication.  
 
 #### Diastolic blood pressure (DBP)
 
@@ -72,31 +70,30 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: blood measure
 - Units: millimoles per liter (mmol/L)
-- Adjustments: adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
-- Covariates: sex
-
+- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No), insulin medication use (diabetes_status:insulin_medication; Yes = 1, No = 0)
+We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### High density lipoprotein (HDL) cholesterol
     
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
-- Adjustments: cholesterol_med 
-- Covariates: sex
+- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No)
+We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 
 #### Triglycerides 
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
-- Adjustments: cholesterol_med 
-- Covariates: sex
+- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No)
+We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### Glycated haemoglobin (HbA1c)
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
-- Adjusments: diabetes_status:insulin_medication 
-- Covariates: sex
+- Covariates: sex, insulin medication use (diabetes_status:insulin_medication; Yes = 1, No = 0)
+We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### Leptin 
 
@@ -108,8 +105,8 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: blood measure. Conversion factor 1 μIU/mL = 6.00 pmol/L.
 - Units: pmol/L
-- Adjustments: diabetes_status:insulin_medication 
-- Covariates: sex
+- Covariates: sex, insulin medication use (diabetes_status:insulin_medication; Yes = 1, No = 0)
+We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### Adiponectin 
 
@@ -121,8 +118,8 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L) 
-- Adjustments: cholesterol_med 
-- Covariates: sex
+- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No)
+We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### Vitamin D 
 
@@ -136,8 +133,9 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: blood measure 
 - Units: milligrams per liter (mg/L)
-- Adjustments: cholesterol_med 
-- Covariates: sex
+- Covariates: sex, medication for cholesterol (cholesterol_med; 1 = Yes, 0 = No)
+We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+
 
 #### Interleukin-6 (Il6) 
 
@@ -151,24 +149,21 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: blood measure 
 - Units: picomoles per liter (pmol/L)
-- Adjustments: apply constant for hormonal contraception use, and hormone replacement therapy 
-- Covariates: sex, age of menarche, parity (number of offspring) and  age at menopause 
-
+- Covariates: sex, hormonal contraception (1 = Yes, 0 = No), hormone replacement therapy (1 = Yes, 0 = No)
+We will adjust for hormonal contraception/hormone replacement therapy by applying a relative reduction to the measured value. 
 
 #### Testosterone 
 
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
-- Adjustments: apply constant for hormonal contraception use, and hormone replacement therapy 
-- Covariates: sex, age of menarche, parity (number of offspring) and  age at menopause 
-
+- Covariates: sex, hormonal contraception (hormone_cont; 1 = Yes, 0 = No), hormone replacement therapy (hormone_rep; 1 = Yes, 0 = No)
+We will adjust for hormonal contraception/hormone replacement therapy by applying a relative reduction to the measured value. 
 
 #### Sex hormone binding globulin 
 
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
-- Adjustments: apply constant for hormonal contraception use, and hormone replacement therapy 
-- Covariates: sex, age of menarche, parity (number of offspring) and  age at menopause 
-
+- Covariates: sex, hormonal contraception (1 = Yes, 0 = No), hormone replacement therapy (1 = Yes, 0 = No)
+We will adjust for hormonal contraception/hormone replacement therapy by applying a relative reduction to the measured value. 
 
 
