@@ -24,6 +24,8 @@ ID3 ID3 2 NA 0 0
 - `my_covariate1` (optional) = Additional study-specific covariate e.g. batch
 - `my_covariate2` (optional) = Additional study-specific covariate e.g. batch
 
+**Please ensure that every individual being analysed has an entry in this `static_covariates.txt` file.**
+
 If you are adding optional study-specific static covariates please ensure that your `config.env` file is also updated for example the line defining `static_covariates` will look like:
 
 ```
