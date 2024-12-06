@@ -154,7 +154,12 @@ We will adjust for statin/cholesterol lowering medication by applying a relative
 
 #### Testosterone 
 
-- Definition: blood measure 
+- Definition: Total testosterone, blood measure 
+- Units: nanomoles per liter (nmol/L)
+- Covariates: sex
+- We will not adjust for hormonal contraception/hormone replacement therapy since this is likely to significantly reduce sample sizes available for collection. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to drug use.
+
+- Definition: Bioavailable testosterone, blood measure 
 - Units: nanomoles per liter (nmol/L)
 - Covariates: sex
 - We will not adjust for hormonal contraception/hormone replacement therapy since this is likely to significantly reduce sample sizes available for collection. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to drug use.
