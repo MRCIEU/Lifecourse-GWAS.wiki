@@ -152,14 +152,16 @@ We will adjust for statin/cholesterol lowering medication by applying a relative
 - Covariates: sex, hormonal contraception (1 = Yes, 0 = No), hormone replacement therapy (1 = Yes, 0 = No)
 - We will not adjust for hormonal contraception/hormone replacement therapy since this is likely to significantly reduce sample sizes available for collection. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to drug use.
 
-#### Testosterone 
+#### Total testosterone 
 
-- Definition: Total testosterone, blood measure 
+- Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
 - Covariates: sex
 - We will not adjust for hormonal contraception/hormone replacement therapy since this is likely to significantly reduce sample sizes available for collection. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to drug use.
 
-- Definition: Bioavailable testosterone, blood measure 
+#### Bioavailable testosterone 
+
+- Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
 - Covariates: sex
 - We will not adjust for hormonal contraception/hormone replacement therapy since this is likely to significantly reduce sample sizes available for collection. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to drug use.
