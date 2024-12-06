@@ -53,15 +53,15 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: Automated reading 
 - Units: millimetres of mercury (mmHg)
-- Covariates: sex, blood pressure medication (bp_med; Yes = 1, No =0)
-We will adjust for blood pressure medication by applying a a constant increase of 15mmHg in individuals taking medication.  
+- Covariates: sex, blood pressure medication (bp_med; Yes = 1, No =0).
+- We will adjust for blood pressure medication by applying a a constant increase of 15mmHg in individuals taking medication.  
 
 #### Diastolic blood pressure (DBP)
 
 - Definition: Automated reading
 - Units: millimetres of mercury (mmHg)
-- Adjustments: adjust for blood pressure medication. Applying a constant increase of 15mmHg in individuals taking medication.
-- Covariates: sex
+- Covariates: sex, blood pressure medication (bp_med; Yes = 1, No =0).
+- We will adjust for blood pressure medication by applying a a constant increase of 15mmHg in individuals taking medication.  
 
 
 ## Blood measures
@@ -77,23 +77,23 @@ We will adjust for statin/cholesterol lowering medication by applying a relative
     
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
-- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No)
-We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No).
+- We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 
 #### Triglycerides 
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
-- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No)
-We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No).
+- We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### Glycated haemoglobin (HbA1c)
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
-- Covariates: sex, insulin medication use (diabetes_status:insulin_medication; Yes = 1, No = 0)
-We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+- Covariates: sex, insulin medication use (diabetes_status:insulin_medication; Yes = 1, No = 0).
+- We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### Leptin 
 
@@ -105,8 +105,8 @@ We will adjust for statin/cholesterol lowering medication by applying a relative
 
 - Definition: blood measure. Conversion factor 1 μIU/mL = 6.00 pmol/L.
 - Units: pmol/L
-- Covariates: sex, insulin medication use (diabetes_status:insulin_medication; Yes = 1, No = 0)
-We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+- Covariates: sex, insulin medication use (diabetes_status:insulin_medication; Yes = 1, No = 0).
+- We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### Adiponectin 
 
@@ -118,8 +118,8 @@ We will adjust for statin/cholesterol lowering medication by applying a relative
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L) 
-- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No)
-We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No).
+- We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### Vitamin D 
 
@@ -133,8 +133,8 @@ We will adjust for statin/cholesterol lowering medication by applying a relative
 
 - Definition: blood measure 
 - Units: milligrams per liter (mg/L)
-- Covariates: sex, medication for cholesterol (cholesterol_med; 1 = Yes, 0 = No)
-We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+- Covariates: sex, medication for cholesterol (cholesterol_med; 1 = Yes, 0 = No).
+- We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 
 #### Interleukin-6 (Il6) 
@@ -150,20 +150,21 @@ We will adjust for statin/cholesterol lowering medication by applying a relative
 - Definition: blood measure 
 - Units: picomoles per liter (pmol/L)
 - Covariates: sex, hormonal contraception (1 = Yes, 0 = No), hormone replacement therapy (1 = Yes, 0 = No)
-We will adjust for hormonal contraception/hormone replacement therapy by applying a relative reduction to the measured value. 
+- We will not adjust for hormonal contraception/hormone replacement therapy since this is likely to significantly reduce sample sizes available for collection. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to drug use.
 
 #### Testosterone 
 
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
-- Covariates: sex, hormonal contraception (hormone_cont; 1 = Yes, 0 = No), hormone replacement therapy (hormone_rep; 1 = Yes, 0 = No)
-We will adjust for hormonal contraception/hormone replacement therapy by applying a relative reduction to the measured value. 
+- Covariates: sex
+- We will not adjust for hormonal contraception/hormone replacement therapy since this is likely to significantly reduce sample sizes available for collection. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to drug use.
 
 #### Sex hormone binding globulin 
 
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
-- Covariates: sex, hormonal contraception (1 = Yes, 0 = No), hormone replacement therapy (1 = Yes, 0 = No)
-We will adjust for hormonal contraception/hormone replacement therapy by applying a relative reduction to the measured value. 
+- Covariates: sex
+- We will not adjust for hormonal contraception/hormone replacement therapy since this is likely to significantly reduce sample sizes available for collection. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to drug use.
+
 
 
