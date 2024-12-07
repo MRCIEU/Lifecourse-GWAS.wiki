@@ -84,8 +84,7 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
   - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
   - `insulin_med`: Insulin medication use (1 = Yes, 0 = No).
 
-
-#### Triglycerides 
+#### Triglycerides
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
@@ -97,8 +96,8 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
-- Covariates: sex, insulin medication use (diabetes_status:insulin_medication; Yes = 1, No = 0).
-- We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+- Covariates:
+  - `insulin_med`: Insulin medication use (1 = Yes, 0 = No).
 
 #### Leptin 
 
@@ -110,27 +109,25 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: blood measure. Conversion factor 1 μIU/mL = 6.00 pmol/L.
 - Units: pmol/L
-- Covariates: sex, insulin medication use (diabetes_status:insulin_medication; Yes = 1, No = 0).
-- We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+- Covariates: 
+  - `insulin_med`: Insulin medication use (1 = Yes, 0 = No).
 
 #### Adiponectin 
 
 - Definition: blood measure 
 - Units: micrograms per milliliter (μg/ml)
-- Covariates: sex
 
 #### Calcium 
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L) 
-- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No).
-- We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+- Covariates: 
+  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### Vitamin D 
 
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L) 
-- Covariates: sex
 
 ## Immune markers
 
@@ -138,15 +135,13 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: blood measure 
 - Units: milligrams per liter (mg/L)
-- Covariates: sex, medication for cholesterol (cholesterol_med; 1 = Yes, 0 = No).
-- We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
-
+- Covariates: 
+  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### Interleukin-6 (Il6) 
 
 - Definition: blood measure 
 - Units: picograms per millilitre (pg/ml)
-- Covariates: sex
 
 ## Sex hormones
 
@@ -154,29 +149,26 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: blood measure 
 - Units: picomoles per liter (pmol/L)
-- Covariates: sex, hormonal contraception (1 = Yes, 0 = No), hormone replacement therapy (1 = Yes, 0 = No)
-- We will not adjust for hormonal contraception/hormone replacement therapy since this is likely to significantly reduce sample sizes available for collection. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to drug use.
+- Covariates: 
+  - `hormone_med`: hormonal contraception or hormone replacement therapy (1 = Yes, 0 = No). If data is missing or not available then set this value to 0. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to unadjusted drug use.
 
 #### Total testosterone 
 
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
-- Covariates: sex
-- We will not adjust for hormonal contraception/hormone replacement therapy since this is likely to significantly reduce sample sizes available for collection. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to drug use.
+- Covariates: 
+  - `hormone_med`: hormonal contraception or hormone replacement therapy (1 = Yes, 0 = No). If data is missing or not available then set this value to 0. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to unadjusted drug use.
 
 #### Bioavailable testosterone 
 
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
-- Covariates: sex
-- We will not adjust for hormonal contraception/hormone replacement therapy since this is likely to significantly reduce sample sizes available for collection. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to drug use.
+- Covariates: 
+  - `hormone_med`: hormonal contraception or hormone replacement therapy (1 = Yes, 0 = No). If data is missing or not available then set this value to 0. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to unadjusted drug use.
 
 #### Sex hormone binding globulin 
 
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
-- Covariates: sex
-- We will not adjust for hormonal contraception/hormone replacement therapy since this is likely to significantly reduce sample sizes available for collection. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to drug use.
-
-
-
+- Covariates: 
+  - `hormone_med`: hormonal contraception or hormone replacement therapy (1 = Yes, 0 = No). If data is missing or not available then set this value to 0. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to unadjusted drug use.
