@@ -1,11 +1,19 @@
 We are currently including the following set of phenotypes in this analysis round. To be included a cohort will need to provide at least one phenotype. The list is somewhat aspirational and if bandwidth limits the number of phenotypes that can be contributed, that is fine.
 
+All traits will use the following static covariates
+
+- `sex` (1=Male, 2=Female)
+- `yob` (Can be approximate to distinguish generations if exact values are not available)
+
+Any phenotype-specific covariates required are listed below. Note that Phenotype-specific covariates can be time-varying (e.g. medications may start and stop over the lifecourse if there is longitudinal data for an individual).
+
+To see an example of the relevant data files and their columns / formats required for each phenotype please see here: https://github.com/MRCIEU/Lifecourse-GWAS/tree/main/test/example-data
+
 ## Anthropometric
 
 #### Body Mass Index (BMI)
 
 - Units: kilograms/metres^2 (kg/m2)
-- Covariates: sex
 
 Note: These data will also be used to calculate BMI-for-age z-scores, applying the WHO growth reference standards for individuals aged 0 to 19 years. This standardised approach ensures accurate age- and sex-specific assessments based on internationally recognised benchmarks.
 
@@ -13,39 +21,33 @@ Note: These data will also be used to calculate BMI-for-age z-scores, applying t
 
 - Definition: Standing height
 - Units: centimeters (cm)
-- Covariates: sex
 
 Note: These data will also be used to calculate height-for-age z-scores, applying the WHO growth reference standards for individuals aged 0 to 19 years. This standardised approach ensures accurate age- and sex-specific assessments based on internationally recognised benchmarks.
 
 #### Waist circumference
 
 - Units: centimeters (cm)
-- Covariates: sex
 
 #### Waist to hip ratio (WHR)
     
 - Definition: Divide the waist measurement (cm) by hip measurement (cm) (cm/cm)
 - Units: Absolute ratio 
-- Covariates: sex
 
 #### Bone mineral density (BMD)
         
 - Definition: Total body bone mineral density (TB-BMD) measured using Dual-Energy X-ray Absorptiometry (DXA) scanning equipment.
 - Units: grams/centimeters^2 (g/cm2)
-- Covariates: sex
 
 ## Lung function 
 
 #### Forced expiratory volume in 1 second (FEV1)
 
 - Units: Litres (l)
-- Covariates: sex
 
 ####  FEV1/FVC ratio
 
 - Definition: Ratio of Forced expiratory volume in 1 second (litres) to Forced Vital Capacity  (litres)
 - Units: Please state whether absolute ratio value or Z-scores are being provided.  
-- Covariates: sex
 
 ## Cardiovascular
 
@@ -53,16 +55,15 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: Automated reading 
 - Units: millimetres of mercury (mmHg)
-- Covariates: sex, blood pressure medication (bp_med; Yes = 1, No =0).
-- We will adjust for blood pressure medication by applying a a constant increase of 15mmHg in individuals taking medication.  
+- Covariates
+  - `bp_med`: blood pressure medication (1=Yes, 2=No). We will adjust for blood pressure medication by applying a constant increase of 15mmHg in individuals taking medication.
 
 #### Diastolic blood pressure (DBP)
 
 - Definition: Automated reading
 - Units: millimetres of mercury (mmHg)
-- Covariates: sex, blood pressure medication (bp_med; Yes = 1, No =0).
-- We will adjust for blood pressure medication by applying a a constant increase of 15mmHg in individuals taking medication.  
-
+- Covariates: 
+  - `bp_med`: blood pressure medication (1=Yes, 2=No). We will adjust for blood pressure medication by applying a constant increase of 15mmHg in individuals taking medication.
 
 ## Blood measures
 
@@ -70,23 +71,27 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: blood measure
 - Units: millimoles per liter (mmol/L)
-- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No), insulin medication use (diabetes_status:insulin_medication; Yes = 1, No = 0)
-We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+- Covariates: 
+  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+  - `insulin_med`: Insulin medication use (1 = Yes, 0 = No).
+
 
 #### High density lipoprotein (HDL) cholesterol
     
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
-- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No).
-- We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+- Covariates: 
+  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+  - `insulin_med`: Insulin medication use (1 = Yes, 0 = No).
 
 
 #### Triglycerides 
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
-- Covariates: sex, statin medication use (cholesterol_med; 1 = Yes, 0 = No).
-- We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+- Covariates: 
+  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+  - `insulin_med`: Insulin medication use (1 = Yes, 0 = No).
 
 #### Glycated haemoglobin (HbA1c)
 
