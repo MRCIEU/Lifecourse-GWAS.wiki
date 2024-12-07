@@ -56,14 +56,14 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 - Definition: Automated reading 
 - Units: millimetres of mercury (mmHg)
 - Covariates
-  - `bp_med`: blood pressure medication (1=Yes, 2=No). We will adjust for blood pressure medication by applying a constant increase of 15mmHg in individuals taking medication.
+  - `bp_med`: blood pressure medication (1=Yes, 0=No). We will adjust for blood pressure medication by applying a constant increase of 15mmHg in individuals taking medication.
 
 #### Diastolic blood pressure (DBP)
 
 - Definition: Automated reading
 - Units: millimetres of mercury (mmHg)
 - Covariates: 
-  - `bp_med`: blood pressure medication (1=Yes, 2=No). We will adjust for blood pressure medication by applying a constant increase of 15mmHg in individuals taking medication.
+  - `bp_med`: blood pressure medication (1=Yes, 0=No). We will adjust for blood pressure medication by applying a constant increase of 15mmHg in individuals taking medication.
 
 ## Blood measures
 
