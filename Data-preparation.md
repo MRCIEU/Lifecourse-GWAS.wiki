@@ -1,3 +1,5 @@
+An example of how to format the various files required for the pipeline is provided here: https://github.com/MRCIEU/Lifecourse-GWAS/tree/main/test/example-data
+
 ## Covariate data
 
 There are three types of covariate data used in the pipeline
