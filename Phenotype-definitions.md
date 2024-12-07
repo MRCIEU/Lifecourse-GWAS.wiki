@@ -13,7 +13,7 @@ To see an example of the relevant data files and their columns / formats require
 
 #### Body Mass Index (BMI)
 
-- Units: kilograms/metres^2 (kg/m2)
+- Units: kilograms/metres$^2$ (kg/m2)
 
 Note: These data will also be used to calculate BMI-for-age z-scores, applying the WHO growth reference standards for individuals aged 0 to 19 years. This standardised approach ensures accurate age- and sex-specific assessments based on internationally recognised benchmarks.
 
