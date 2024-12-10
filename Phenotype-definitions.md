@@ -157,18 +157,18 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
 - Covariates: 
-  - `hormone_med`: hormonal contraception or hormone replacement therapy (1 = Yes, 0 = No). If data is missing or not available then set this value to 0. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to unadjusted drug use.
+  - `hormone_med`: hormonal contraception or hormone replacement therapy (1 = Yes, 0 = No). If data are missing or not available then set this value to 0. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to unadjusted drug use.
 
 #### Bioavailable testosterone 
 
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
 - Covariates: 
-  - `hormone_med`: hormonal contraception or hormone replacement therapy (1 = Yes, 0 = No). If data is missing or not available then set this value to 0. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to unadjusted drug use.
+  - `hormone_med`: hormonal contraception or hormone replacement therapy (1 = Yes, 0 = No). If data are missing or not available then set this value to 0. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to unadjusted drug use.
 
 #### Sex hormone binding globulin 
 
 - Definition: blood measure 
 - Units: nanomoles per liter (nmol/L)
 - Covariates: 
-  - `hormone_med`: hormonal contraception or hormone replacement therapy (1 = Yes, 0 = No). If data is missing or not available then set this value to 0. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to unadjusted drug use.
+  - `hormone_med`: hormonal contraception or hormone replacement therapy (1 = Yes, 0 = No). If data are missing or not available then set this value to 0. We will conduct a sensitivity analysis at the meta-analysis stage, to assess whether potential heterogeneity in GxAge interaction effects observed are attributed to unadjusted drug use.
