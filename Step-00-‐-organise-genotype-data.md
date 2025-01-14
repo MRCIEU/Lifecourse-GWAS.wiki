@@ -1,6 +1,6 @@
 This step checks the input genotype data, extracts an LD pruned subset for subsequent analysis, and identifies a subset of high quality variants to use for subsequent analysis. Notes:
 
-- Make sure that you have your genotype data in plink `bed/bim/fam` format, with a different dataset for each chromosome.
+- Please ensure that the genetic data is setup according to the instructions in the [[Data preparation]] page
 - This ran in 25 minutes on 450k samples in UK Biobank with `env_threads=100` and used approx 10Gb RAM
 
 ## To run
