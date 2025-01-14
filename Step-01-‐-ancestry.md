@@ -12,7 +12,7 @@ To run:
 ./01-ancestry.sh
 ```
 
-If necessary the script can be resumed at different steps e.g. `prune`, `related`, `pcs`, `grm`. i.e.
+If necessary the script can be resumed at different steps e.g. `related`, `pcs`, `grm`, `keeplists`. i.e.
 
 ```bash
 ./01-ancestry.sh pcs
