@@ -46,6 +46,8 @@ For the `sftp_username` parameter - please contact us if you haven't received th
 
 For the `cohort_name` parameter - please provide only an alphanumeric string with no spaces or special characters (e.g. `ALSPAC`).
 
+Please check that the `genome_build` field is correct.
+
 ## Specifying `genotype_input_list`
 
 The location of the `.bgen` and `.sample` files need to be specified in a particular way, please see [here for details](https://github.com/MRCIEU/Lifecourse-GWAS/wiki/Data-preparation#creating-the-genotype_input_list).
