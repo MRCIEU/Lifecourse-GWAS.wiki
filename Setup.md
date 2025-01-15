@@ -54,7 +54,7 @@ The location of the `.bgen` and `.sample` files need to be specified in a partic
 
 ## Installing R packages
 
-In R (ideally version 4.3.2) run the following:
+In R (ideally version 4.4.2) run the following:
 
 ```r
 install.packages("renv")
