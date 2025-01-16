@@ -72,6 +72,18 @@ ID2 ID2 2.9 23.50 NA
 ID3 ID3 2.5 65.83 1
 ```
 
+## Optional PCs file
+
+The pipeline will generate PCs automatically from the genotype data, accounting for family relatedness where necessary, and using the standard flashpca algorithm. However if you wish to provide previously generated PCs then this is possible. Save a file named `pcs.txt` in the `$genotype_processed_dir` location that is specified in the `config.env` file. The file should be formatted as:
+
+```
+FID IID PC1 PC2 PC3 PC4
+ID1 ID1 0.1 -0.2 0.04 0.07
+ID2 ID2 0.2 -0.4 0.03 0.06
+```
+
+i.e. each row is an individual with their family ID and individual ID followed by a value for each principal component that you wish to include in the analysis.
+
 ## Optional sample inclusion file
 
 It may be convenient to use bulk phenotype or genotype data files and specify a subset of individuals in those files to be analysed in the pipeline. Do this by setting `sample_inclusion_list="/path/to/textfile"` in `config.env` and formatting this file with one individual per row, with their family ID and individual ID columns e.g.
