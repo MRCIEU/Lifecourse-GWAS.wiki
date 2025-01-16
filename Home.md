@@ -31,6 +31,8 @@ The working group for this consortium consists of:
 - Eleanor Sanderson
 - Gibran Hemani
 
+Code reviewers: Aimee Hanson and Venexia Walker
+
 Lifecourse GWAS consortium website: https://lifecourse-gwas.github.io
 
 ## Bug reports
