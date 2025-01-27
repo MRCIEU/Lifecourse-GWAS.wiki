@@ -103,7 +103,6 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 - Definition: blood measure 
 - Units: nanogram per milliliter (ng/ml) 
-- Covariates: sex
 
 #### Insulin 
 
