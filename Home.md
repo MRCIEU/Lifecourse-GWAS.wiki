@@ -13,7 +13,7 @@ This pipeline forms part of the overall [Analysis plan](https://github.com/MRCIE
 
 ## Principles of collaboration
 
-Please read the Principles of Collaboration [here](https://uob-my.sharepoint.com/:w:/g/personal/sd20930_bristol_ac_uk/EYsqbaHSoYhCusA5zi39nicBmUC15LDaq_nIh4lVBWDtmw?e=2Zp14b) which details information about software and data sharing, publication and authorship, and extensions to the work.
+Please read the Principles of Collaboration [here](https://github.com/MRCIEU/Lifecourse-GWAS/blob/main/Principles%20of%20collaboration.pdf) which details information about software and data sharing, publication and authorship, and extensions to the work.
 
 ## Sign up
 
