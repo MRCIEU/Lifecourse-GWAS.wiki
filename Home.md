@@ -6,7 +6,7 @@ This wiki will guide you through the Lifecourse-GWAS consortium analysis. Here, 
 
 We have prepared the pipeline to minimise time and energy required by analysts to contribute data to the overall effort, ensure harmonisation across cohorts, and minimise errors. The use of standardised procedures across all samples is critical in order to increase the effectiveness of the subsequent meta-analyses that we be run internally upon receipt of these GWAS. Because there is always a chance of error, we may ask some analyses to be re-run. We encourage analysts to organize and save their scripts, files, and directories just in case a re-analysis is required.
 
-This pipeline forms part of the overall [Analysis plan](https://uob-my.sharepoint.com/:w:/g/personal/sd20930_bristol_ac_uk/EcHc2YS4szBAmEyCbVH5vpYBGEIBMDO5fx0Wpxbv-BJpgg?e=Cq6aXW). Specifically, it implements the per-cohort age-stratified GWAS studies that will contribute to an overall age-stratified meta analysis.
+This pipeline forms part of the overall [Analysis plan](https://github.com/MRCIEU/Lifecourse-GWAS/blob/main/lifecourse_gwas_analysisplan.pdf). Specifically, it implements the per-cohort age-stratified GWAS studies that will contribute to an overall age-stratified meta analysis.
 
 ![LifecourseGWAS-cohort-pipeline drawio-2](https://github.com/user-attachments/assets/af9745a3-bb50-4c50-b477-8ca639457844)
 
