@@ -106,7 +106,7 @@ Note: These data will also be used to calculate height-for-age z-scores, applyin
 
 #### Insulin 
 
-- Definition: blood measure. Conversion factor 1 μIU/mL = 6.00 pmol/L.
+- Definition: blood measure. Conversion factor 1 μIU/L = 6.00 pmol/L.
 - Units: pmol/L
 - Covariates: 
   - `insulin_med`: Insulin medication use (1 = Yes, 0 = No).
