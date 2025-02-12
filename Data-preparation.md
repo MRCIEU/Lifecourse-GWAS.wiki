@@ -15,8 +15,8 @@ There should be a single covariate file for the 'static' covariates in the analy
 ```
 FID IID sex yob my_covariate1 my_covariate2
 ID1 ID1 1 1970 1 1
-ID2 ID2 1 1974 0 NA
-ID3 ID3 2 NA 0 0
+ID2 ID2 1 1974 0 1
+ID3 ID3 2 1978 0 0
 ```
 
 - `FID` (required) = family ID (recommended to be same as individual ID) 
