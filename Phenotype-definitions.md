@@ -22,8 +22,6 @@ Note: These data will also be used to calculate BMI-for-age z-scores, applying t
 - Definition: Standing height
 - Units: centimeters (cm)
 
-Note: These data will also be used to calculate height-for-age z-scores, applying the WHO growth reference standards for individuals aged 0 to 19 years. This standardised approach ensures accurate age- and sex-specific assessments based on internationally recognised benchmarks.
-
 #### Waist circumference
 
 - Units: centimeters (cm)
