@@ -72,7 +72,7 @@ ID2 ID2 2.9 23.50 0
 ID3 ID3 2.5 65.83 1
 ```
 
-**Missing values in the time-varying (medication related) covariates should be coded as 0, i.e. the same as if the individual is not taking any medication. Please remove any individuals where data for the 'value' and/or 'age' column are missing.**
+**Missing values in the time-varying (medication related) covariates should be coded as 0, i.e. the same as if the individual is not taking any medication. Please remove any individuals where data for the `value` and/or `age` column are missing.**
 
 ## Optional PCs file
 
