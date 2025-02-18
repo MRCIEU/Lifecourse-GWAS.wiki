@@ -72,7 +72,7 @@ ID2 ID2 2.9 23.50 0
 ID3 ID3 2.5 65.83 1
 ```
 
-**Missing values are accepted in the time-varying covariates column in the phenotype text file and should be specified with `0`**
+**Missing values are accepted in the time-varying covariates column in the phenotype text file and should be specified with `0`.**
 **Missing values are _not_ accepted in the value and age columns - the associated observation should be omitted from the phenotype text file**
 
 ## Optional PCs file
