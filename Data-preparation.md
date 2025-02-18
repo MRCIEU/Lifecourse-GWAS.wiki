@@ -36,7 +36,7 @@ static_covariates="sex yob my_covariate1 my_covariate2"
 
 Note if year of birth is not available then you can omit this. Don't include the variable in the `static_covariates.txt` and make sure it's removed from the `static_covariates` field in `config.env`.
 
-**Missing values should be specified with `NA` in the covariate text file. These will be dropped.**
+**If there are individuals that have missing values, indicated by `NA`, these will be omitted.**
 
 
 ## Phenotype data
