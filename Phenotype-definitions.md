@@ -63,6 +63,10 @@ Note: These data will also be used to calculate BMI-for-age z-scores, applying t
 - Covariates: 
   - `bp_med`: blood pressure medication (1=Yes, 0=No). We will adjust for blood pressure medication by applying a constant increase of 15mmHg in individuals taking medication.
 
+#### Pulsatile blood pressure (PP) 
+
+Pulsatile blood pressure (PP) will be calculated as the difference between systolic blood pressure (SBP) and diastolic blood pressure (DBP), using the formula: PP = SBP - DBP. 
+
 ## Blood measures
 
 #### Low density lipoprotein (LDL) cholesterol
