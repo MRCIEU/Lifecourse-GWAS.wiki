@@ -36,7 +36,7 @@ static_covariates="sex yob my_covariate1 my_covariate2"
 
 Note if year of birth is not available then you can omit this. Don't include the variable in the `static_covariates.txt` and make sure it's removed from the `static_covariates` field in `config.env`.
 
-**Missing values are accepted and should be specified with `NA` in the covariate text file**
+**Missing values should be specified with `NA` in the covariate text file. These will be dropped.**
 
 
 ## Phenotype data
@@ -72,8 +72,7 @@ ID2 ID2 2.9 23.50 0
 ID3 ID3 2.5 65.83 1
 ```
 
-**Missing values are accepted in the time-varying covariates column in the phenotype text file and should be specified with `0`.**
-**Missing values are _not_ accepted in the value and age columns - the associated observation should be omitted from the phenotype text file**
+Missing values in the time-varying (medication related) covariates should be coded as 0, i.e. the same as if the individual is not taking any medication.
 
 ## Optional PCs file
 
