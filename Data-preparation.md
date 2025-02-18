@@ -15,7 +15,7 @@ There should be a single covariate file for the 'static' covariates in the analy
 ```
 FID IID sex yob my_covariate1 my_covariate2
 ID1 ID1 1 1970 1 1
-ID2 ID2 1 1974 0 1
+ID2 ID2 1 NA 0 1
 ID3 ID3 2 1978 0 0
 ```
 
@@ -36,7 +36,7 @@ static_covariates="sex yob my_covariate1 my_covariate2"
 
 Note if year of birth is not available then you can omit this. Don't include the variable in the `static_covariates.txt` and make sure it's removed from the `static_covariates` field in `config.env`.
 
-**Missing values are accepted and should be specified with `NA` in all phenotype and covariate text files**
+**Missing values are accepted and should be specified with `NA` in the covariate text file**
 
 
 ## Phenotype data
@@ -71,6 +71,9 @@ ID1 ID1 2.6 15.33 0
 ID2 ID2 2.9 23.50 0
 ID3 ID3 2.5 65.83 1
 ```
+
+**Missing values are accepted in the time-varying covariates column in the phenotype text file and should be specified with `0`**
+**Missing values are _not_ accepted in the value and age columns - the associated observation should be omitted from the phenotype text file**
 
 ## Optional PCs file
 
