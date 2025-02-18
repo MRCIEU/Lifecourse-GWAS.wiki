@@ -81,14 +81,14 @@ Pulsatile blood pressure (PP) will be calculated as the difference between systo
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
 - Covariates: 
-  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). This will be included as a binary covariate.
 
 #### Triglycerides
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L)
 - Covariates: 
-  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). This will be included as a binary covariate.  
 
 #### Glycated haemoglobin (HbA1c)
 
