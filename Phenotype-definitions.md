@@ -92,7 +92,6 @@ Pulsatile blood pressure (PP) will be calculated as the difference between systo
 - Units: millimoles per liter (mmol/L)
 - Covariates: 
   - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
-  - `insulin_med`: Insulin medication use (1 = Yes, 0 = No).
 
 #### Glycated haemoglobin (HbA1c)
 
@@ -122,8 +121,6 @@ Pulsatile blood pressure (PP) will be calculated as the difference between systo
 
 - Definition: blood measure 
 - Units: millimoles per liter (mmol/L) 
-- Covariates: 
-  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### Vitamin D 
 
@@ -136,8 +133,6 @@ Pulsatile blood pressure (PP) will be calculated as the difference between systo
 
 - Definition: blood measure 
 - Units: milligrams per liter (mg/L)
-- Covariates: 
-  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
 
 #### Interleukin-6 (Il6) 
 
