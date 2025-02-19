@@ -9,6 +9,10 @@ Any phenotype-specific covariates required are listed below. Note that Phenotype
 
 To see an example of the relevant data files and their columns / formats required for each phenotype please see here: https://github.com/MRCIEU/Lifecourse-GWAS/tree/main/test/example-data
 
+To ensure consistency and comparability across cohorts, we request that measures collected during pregnancy be excluded, as physiological changes during this period may introduce systematic differences.
+
+Additionally, measures should be sourced from regularly scheduled cohort visits rather than opportunistic data capture, such as emergency room visits or other unplanned medical encounters. This approach enhances data reliability and ensures greater standardisation across cohorts.
+
 ## Anthropometric
 
 #### Body Mass Index (BMI)
