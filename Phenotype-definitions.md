@@ -61,7 +61,7 @@ Note: These data will also be used to calculate BMI-for-age z-scores, applying t
 - Definition: Automated reading
 - Units: millimetres of mercury (mmHg)
 - Covariates: 
-  - `bp_med`: blood pressure medication (1=Yes, 0=No). We will adjust for blood pressure medication by applying a constant increase of 15mmHg in individuals taking medication.
+  - `bp_med`: blood pressure medication (1=Yes, 0=No). We will adjust for blood pressure medication by applying a constant increase of 10mmHg in individuals taking medication.
 
 #### Pulsatile blood pressure (PP) 
 
