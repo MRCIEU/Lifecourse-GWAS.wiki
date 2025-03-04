@@ -31,10 +31,10 @@ ID3 ID3 2 1978 0 0
 If you are adding optional study-specific static covariates please ensure that your `config.env` file is also updated for example the line defining `pheno_covariates` will look like:
 
 ```
-static_covariates="sex yob my_covariate1 my_covariate2"
+pheno_covariates="sex yob my_covariate1 my_covariate2"
 ```
 
-Note if year of birth is not available then you can omit this. Don't include the variable in the `static_covariates.txt` and make sure it's removed from the `static_covariates` field in `config.env`.
+Note if year of birth is not available then you can omit this. Don't include the variable in the `pheno_covariates.txt` and make sure it's removed from the `pheno_covariates` field in `config.env`.
 
 **If there are individuals that have missing values, indicated by `NA`, these will be omitted.**
 
