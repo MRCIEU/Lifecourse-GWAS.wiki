@@ -19,7 +19,13 @@ git clone https://github.com/MRCIEU/Lifecourse-GWAS.git
 
 ## Configure the analysis
 
-Setup your directory locations. Copy the `config-template.env` to a new file called `config.env`, then edit it to have the paths to genotype / phenotype data locations etc as required
+Navigate into the repository folder
+
+```
+cd Lifecourse-GWAS
+```
+
+Then setup your directory locations. Copy the `config-template.env` to a new file called `config.env`, then edit it to have the paths to genotype / phenotype data locations etc as required.
 
 ```
 cp config-template.env config.env
