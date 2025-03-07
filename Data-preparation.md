@@ -10,7 +10,7 @@ There are three types of covariate data used in the pipeline
 
 ### Static covariates
 
-There should be a single covariate file for the 'static' covariates in the analysis. It must be named `pheno_covariates.txt` and stored in the `phenotype_input_dir` folder specified in `config.env`, with the following minimum format (note you may need to provide more covariate columns as explained further below):
+There should be a single covariate file for the 'static' covariates in the analysis. It must be named `static_covariates.txt` and stored in the `phenotype_input_dir` folder specified in `config.env`, with the following minimum format (note you may need to provide more covariate columns as explained further below):
 
 ```
 FID IID sex yob my_covariate1 my_covariate2
@@ -26,15 +26,15 @@ ID3 ID3 2 1978 0 0
 - `my_covariate1` (optional) = Additional study-specific covariate e.g. batch
 - `my_covariate2` (optional) = Additional study-specific covariate e.g. batch
 
-**Please ensure that every individual being analysed has an entry in this `pheno_covariates.txt` file.** This file will be used to provide covariates for all phenotypes, so if individuals are present in the phenotype files but don't have static covariates then they will be omitted from the analaysis for that phenotype.
+**Please ensure that every individual being analysed has an entry in this `static_covariates.txt` file.** This file will be used to provide covariates for all phenotypes, so if individuals are present in the phenotype files but don't have static covariates then they will be omitted from the analaysis for that phenotype.
 
-If you are adding optional study-specific static covariates please ensure that your `config.env` file is also updated for example the line defining `pheno_covariates` will look like:
+If you are adding optional study-specific static covariates please ensure that your `config.env` file is also updated for example the line defining `static_covariates` will look like:
 
 ```
-pheno_covariates="sex yob my_covariate1 my_covariate2"
+static_covariates="sex yob my_covariate1 my_covariate2"
 ```
 
-Note if year of birth is not available then you can omit this. Don't include the variable in the `pheno_covariates.txt` and make sure it's removed from the `pheno_covariates` field in `config.env`.
+Note if year of birth is not available then you can omit this. Don't include the variable in the `static_covariates.txt` and make sure it's removed from the `static_covariates` field in `config.env`.
 
 **If there are individuals that have missing values, indicated by `NA`, these will be omitted.**
 
