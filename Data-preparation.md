@@ -26,7 +26,7 @@ ID3 ID3 2 1978 0 0
 - `my_covariate1` (optional) = Additional study-specific covariate e.g. batch
 - `my_covariate2` (optional) = Additional study-specific covariate e.g. batch
 
-**Please make sure to encode batch effects as binary variables**
+Please make sure to encode batch effects as binary variables.
 
 **Please ensure that every individual being analysed has an entry in this `static_covariates.txt` file.** This file will be used to provide covariates for all phenotypes, so if individuals are present in the phenotype files but don't have static covariates then they will be omitted from the analaysis for that phenotype.
 
