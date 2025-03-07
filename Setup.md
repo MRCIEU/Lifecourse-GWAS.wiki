@@ -48,9 +48,9 @@ results_dir="/EDIT/THIS/PATH"
 
 We will only store non-disclosive summary data in here that is safe to transfer to our servers for checking and subsequent meta-analysis etc.
 
-For the `sftp_username` parameter - please contact us if you haven't received this username and password - it is used to upload results from the analysis to the SFTP server.
+- `sftp_username` and `sas_token` - we will be transferring summary data using Azure cloud, and we'll provide you with a username and token when you're ready to upload. Please contact us if you haven't received these.
 
-For the `cohort_name` parameter - please provide only an alphanumeric string with no spaces or special characters (e.g. `ALSPAC`).
+- `cohort_name` - please provide only an alphanumeric string with no spaces or special characters (e.g. `ALSPAC`).
 
 Please check that the `genome_build` field is correct.
 
