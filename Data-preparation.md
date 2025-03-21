@@ -154,6 +154,7 @@ Explanation:
 - For a `.bgen` file it has two paths in the row - one to the `.bgen` file for that chromosome and one to the `.sample` file for that chromosome
 - `.sample` files can be 're-used' for multiple chromosomes if necessary
 - Ideally order the rows in chromosome order. **Please ensure that the X chromosome is the last row**.
+- **Note that corresponding `bgen.bgi` index files should also be provided**
 
 Once you've created this file please specify where to find it in the `config.env` file e.g.
 
