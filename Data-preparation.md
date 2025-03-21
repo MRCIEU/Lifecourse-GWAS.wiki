@@ -161,12 +161,12 @@ Once you've created this file please specify where to find it in the `config.env
 genotype_input_list="/path/to/geno_files.txt"
 ```
 
-### `bgen-1.2` and indexing
+### `bgen-1.3` and indexing
 
-If you are using `.bgen` files, note that the analysis will run faster if the `.bgen` files are version 1.2 and have corresponding index files (e.g. each `.bgen` file also has a `.bgen.bgi` index file. We have created a helper script to migrate to version 1.2 and create an index:
+If you are using `.bgen` files, note that the pipeline requires the `.bgen.bgi` files, and seems to be faster and more reliable when using bgen version 1.3. We have created a helper script to migrate to version 1.3 and create an index:
 
 ```
-./utils/update_bgen.sh /path/to/new/bgen1.2/directory
+./utils/update_bgen.sh /path/to/new/bgen1.3/directory
 ```
 
-Note that this will copy your original `${genotype_input_list}` file to `${genotype_input_list}.original` and create a new file with the bgen1.2 files listed in the original `${genotype_input_list}`.
+Note that this will copy your original `${genotype_input_list}` file to `${genotype_input_list}.original` and create a new file with the bgen1.3 files and corresponding sample files listed in the original `${genotype_input_list}`.
