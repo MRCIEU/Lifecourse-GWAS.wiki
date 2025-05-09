@@ -170,4 +170,15 @@ If you are using `.bgen` files, note that the pipeline requires the `.bgen.bgi` 
 ./utils/update_bgen.sh /path/to/new/bgen1.3/directory
 ```
 
-Note that this will copy your original `${genotype_input_list}` file to `${genotype_input_list}.original` and create a new file with the bgen1.3 files and corresponding sample files listed in the original `${genotype_input_list}`.
+This will copy your original `${genotype_input_list}` file to `${genotype_input_list}.original` and create a new file with the bgen1.3 files and corresponding sample files listed in the original `${genotype_input_list}`.
+
+### `pgen` format
+
+The pipeline can accept a single file in PLINK2 `pgen` format. This means that a `geno_input.txt` file will not be required. In the `config.env` provide 
+
+```
+pgen_input="/path/to/pfile"
+genotype_input_list=""
+```
+
+Make sure that `./utils/check.sh` completes successfully - it will check that this input is valid.
