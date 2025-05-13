@@ -24,7 +24,8 @@ Contact us to alert us that you plan to upload your results!
 ./utils/upload.sh 00
 ```
 
-(Note that this will prompt you for your SFTP password - contact us if you haven't received this.
+Note that to upload you will need a valid token defined in your `config.env` file under the `sas_token=""` variable. Please contact the lead analysts to get your token. Each token lasts for 7 days, so if it expires please request a new token.
+
 
 ## (Optional) Running in containers
 
