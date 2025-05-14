@@ -172,6 +172,35 @@ If you are using `.bgen` files, note that the pipeline requires the `.bgen.bgi` 
 
 This will copy your original `${genotype_input_list}` file to `${genotype_input_list}.original` and create a new file with the bgen1.3 files and corresponding sample files listed in the original `${genotype_input_list}`.
 
+### `vcf` format
+
+If your data are currently in VCF format, you can attempt to convert it to indexed `.bgen-1.3` format using the `./utils/convert_vcf_to_bgen.sh` script.
+
+Requirements:
+
+- Imputed data in VCF format, split up into a separate VCF file for each chromosome
+- Dosages included within the VCF files (e.g. in the `GP` field)
+
+To run:
+
+1. Create a `geno_input.txt` file that lists the VCF files e.g.
+
+```
+/path/to/vcf/chr1.vcf.gz
+/path/to/vcf/chr2.vcf.gz
+/path/to/vcf/chr3.vcf.gz
+...
+```
+
+2. Specify `genotype_input_list="/path/to/geno_input.txt"` in the `config.env` file
+3. Run the script providing two arguments `./utils/convert_vcf_to_bgen.sh </path/to/bgen/dir> <dosage field>`
+    - `</path/to/bgen/dir>` - this is the desired directory to store the new bgen files
+    - `<dosage field` - this is the genotype dosage field in the VCF files e.g. `GP` or `DS` etc.
+    - e.g. `./utils/convert_vcf_to_bgen.sh /path/to/bgen/dir GP`
+4. Check the `.sample` files - they may not have created FID and IID as you need them. You can update these `.sample` files manually if necessary
+5. Your `geno_input.txt` file will have been copied to `geno_input.txt.original`, and the `geno_inout.txt` file will now have paths to the `.bgen` and `.sample` files as required for the rest of the pipeline.
+
+
 ### `pgen` format
 
 The pipeline can accept a single file in PLINK2 `pgen` format. This means that a `geno_input.txt` file will not be required. In the `config.env` provide 
