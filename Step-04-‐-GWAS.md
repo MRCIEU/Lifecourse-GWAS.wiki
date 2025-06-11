@@ -18,9 +18,13 @@ You can specify which phenotype to run by providing the row number for the `$phe
 
 **Recommended checks:** This will likely be the most computationally demanding part of the pipeline. We suggest checking things are working as expected before running all GWASs. 
 
-1. Make sure that the QQ plot from `00a` looks as expected - the observed test statistics should follow the expected with no inflation or deflation
-2. Make sure that the PRS results from `03` look as expected - you should have strong associations of the PRS with the traits as a positive control
-3. Run just one GWAS and check that you get a sensible result - the `results/04/*fastGWA.summary.rds` file stores information about the GWAS including inflation lambda values etc.
+1. Check the QQ plot from '00a' to ensure it looks as expected. The observed test statistics should closely follow the expected distribution, with minimal inflation or deflation. Ideally, the genomic inflation factor (lambda) should be close to 1.
+2. Review the PRS results from '03' to confirm they behave as expected. You should observe strong associations between the polygenic risk scores (PRS) and the relevant traits, serving as a positive control. Note that the strength of association may vary by age, as the genetic variants are derived from adult GWAS and may perform less well in predicting traits in younger individuals.
+3. Run a single GWAS and verify the output. The file results/04/*fastGWA.summary.rds contains summary statistics including the inflation lambda value. To open this .rds file in R, use the following command:
+```
+gwas_summary <- readRDS("results/04/yourfile.fastGWA.summary.rds")
+```
+Replace "yourfile.fastGWA.summary.rds" with the actual filename.
 
 Once you are happy that things are performing as expected go on to run the rest of the GWASs. Feel free to discuss with the developers!
 
