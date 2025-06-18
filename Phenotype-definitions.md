@@ -97,7 +97,7 @@ Pulsatile blood pressure (PP) will be calculated as the difference between systo
 #### Glycated haemoglobin (HbA1c)
 
 - Definition: blood measure 
-- Units: millimoles per liter (mmol/L)
+- Units: millimoles per liter (mmol/mol)
 - Covariates:
   - `insulin_med`: Insulin medication use (1 = Yes, 0 = No).
 
