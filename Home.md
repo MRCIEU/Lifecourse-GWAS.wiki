@@ -25,11 +25,12 @@ Questions about this Wiki or running the pipeline can be directed to: lifecourse
 
 The working group for this consortium consists of:
 
-- Grace M. Power
-- Genevieve Leyden
-- David Carslake
-- Eleanor Sanderson
-- Gibran Hemani
+- Dr Grace M. Power (lead)
+- Dr Genevieve Leyden
+- Dr David Carslake
+- Professor George Davey Smith
+- Dr Eleanor Sanderson
+- Professor Gibran Hemani
 
 Code reviewers: Aimee Hanson and Venexia Walker
 
