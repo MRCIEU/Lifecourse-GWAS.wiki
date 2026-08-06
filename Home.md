@@ -25,12 +25,14 @@ Questions about this Wiki or running the pipeline can be directed to: lifecourse
 
 The working group for this consortium consists of:
 
-- Dr Grace M. Power (lead)
-- Dr Genevieve Leyden
-- Dr David Carslake
-- Professor George Davey Smith
-- Dr Eleanor Sanderson
-- Professor Gibran Hemani
+- Grace M. Power (lead) — University of Bristol and The University of Queensland
+- Genevieve Leyden — University of Bristol
+- David Carslake — University of Bristol
+- Roya Karimi — University of Bristol and University of Bergen
+- Stefan Johansson — University of Bergen
+- George Davey Smith — University of Bristol
+- Eleanor Sanderson (supervision) — University of Bristol
+- Gibran Hemani (supervision) — University of Bristol
 
 Code reviewers: Aimee Hanson and Venexia Walker
 
