@@ -78,7 +78,8 @@ Pulsatile blood pressure (PP) will be calculated as the difference between systo
 - Definition: blood measure
 - Units: millimoles per liter (mmol/L)
 - Covariates: 
-  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). We will adjust for statin/cholesterol lowering medication by applying a relative reduction to the measured value of 40%. 
+  - `cholesterol_med`: statin medication use (1 = Yes, 0 = No). LDL cholesterol values in statin users are multiplied by 1.4 (equivalent to assuming a ~29% reduction from treatment), and `cholesterol_med` is also included as a binary covariate.
+
 
 #### High density lipoprotein (HDL) cholesterol
     
